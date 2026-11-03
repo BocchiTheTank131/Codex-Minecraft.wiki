@@ -9,12 +9,12 @@
 
 ## Open-Source Libraries & Technologies
 
-Voxel Frontier relies on these battle-tested libraries:
-* **Windowing, Context & Input**: [GLFW 3.4](https://www.glfw.org/) (zlib/libpng license)
-* **OpenGL Loader**: [GLAD 0.1.36](https://glad.dav1d.de/) (MIT license)
-* **Mathematics & Linear Algebra**: [GLM 1.0.1](https://github.com/g-truc/glm) (Happy Bunny / MIT license)
+Voxel Frontier relies on these libraries and tools:
+* **Windowing, Context & Input**: [GLFW 3.4](https://www.glfw.org/)
+* **OpenGL Loader**: [GLAD 0.1.36](https://glad.dav1d.de/)
+* **Mathematics & Linear Algebra**: [GLM 1.0.1](https://github.com/g-truc/glm)
 * **Audio Mixing & Playback**: [miniaudio 0.11.25](https://miniaud.io/) (MIT / Public Domain)
-* **Windows Installer Packaging**: [Inno Setup 7](https://jrsoftware.org/isinfo.php) (Modified BSD license)
+* **Windows Installer Packaging**: [Inno Setup 7](https://jrsoftware.org/isinfo.php)
 
 ## Creative Inspirations & Disclaimers
 
@@ -30,10 +30,6 @@ No consolidated root LICENSE or asset-rights manifest was found during this revi
 
 ← [Known Limitations](Known-Limitations) • [Wiki Home](Home) • [Documentation Guide](Documentation-Guide) →
 
-
-
 ## Sources and scope
 
 [README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

@@ -2,7 +2,6 @@
 
 Coherent snapshots, coordinated checkpoint commits and verified previous-generation recovery.
 
-
 ## Checkpoint lifecycle
 
 The main thread captures a coherent immutable snapshot. A background encoder owns that snapshot, validates/stages components and prepares their manifest. The commit path uses a writer lock, staged temporary files, a recovery journal and **per-file atomic replacement**, not a single atomic directory swap. The manifest identifies one complete generation and records each component's byte count and 64-bit FNV-1a-style signature (offset 14695981039346656037; prime 1099511628211).
@@ -28,14 +27,10 @@ The full game attempts autosave after its 12-second interval when saving is elig
 
 In world selection, the explicit recovery action requires a second R within five seconds. It verifies the previous checkpoint and creates a separate recovered world, preserving the source. If verification fails, do not manually mix component files from different generations. The standalone demo does not persist gameplay progress.
 
-
 ## Related pages
 
 [Troubleshooting](Troubleshooting) · [Installation](Installation) · [Testing and Validation](Testing-and-Validation)
 
-
 ## Sources and scope
 
 [src/SaveFile.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/SaveFile.cpp) · [src/SaveSnapshot.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/SaveSnapshot.cpp) · [src/Game.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Game.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

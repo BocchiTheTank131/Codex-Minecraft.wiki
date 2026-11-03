@@ -31,10 +31,6 @@ Right-click a Compass or press **`N`** to open the per-world Waypoint Manager:
 
 ← [Transportation](Transportation) • [Wiki Home](Home) • [Weather](Weather) →
 
-
-
 ## Sources and scope
 
 [src/Navigation.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Navigation.cpp) · [src/GameNavigation.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/GameNavigation.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

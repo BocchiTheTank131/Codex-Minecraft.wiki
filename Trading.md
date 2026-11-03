@@ -59,7 +59,6 @@ Only changed Merchant rows are listed; these are not the published v2.20.0 price
 | 3 | 1 Iron Ingot | 6 Coal |
 | 4 | 2 Iron Ingot | 24 Torch |
 
-
 ## Availability, stock and supplies
 
 Trade during work/meeting routines; resting, sheltering or fleeing villagers refuse trade. Each NPC has independent stock, initially 4/4/4/4/2 and capped at six per row. Each NPC attempts restocking after 300 active village seconds: **four shared village supplies** buys one additional purchase in each row, subject to the cap. The four-supply cost is per restock attempt, not per row or trade. Independent travelers have finite stock and no village restocking.
@@ -68,14 +67,10 @@ Village supplies begin at 16 and cap at 256. A trade adds two, a request eight a
 
 Transactions use unlocked inventory slots. A missing payment or insufficient output capacity rejects the exchange without consuming payment or stock. Reputation modifies qualifying costs; see [Village Reputation](Village-Reputation).
 
-
 ## Related pages
 
 [Villages](Villages) · [Villager Professions](Villager-Professions) · [Village Reputation](Village-Reputation) · [Village Requests and Projects](Village-Requests-and-Projects)
 
-
 ## Sources and scope
 
 [src/Villages.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Villages.cpp) · [src/VillageBehavior.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/VillageBehavior.cpp) · [src/GameVillages.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/GameVillages.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

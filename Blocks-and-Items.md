@@ -1,412 +1,487 @@
-# Blocks & Items Catalog
+# Item catalog
 
-> Comprehensive reference of all 365 registered items and 355 block types.
+There are **365 registered items**. Use browser Find for a name or ID, or choose a letter below. IDs are stable save identifiers; a Filled Map also has per-stack identity metadata. The [Block Reference](Block-Reference) lists 355 base block types separately.
 
-## Catalog Overview
+For acquisition and use, follow [Crafting](Crafting), [Smelting](Smelting), [Farming](Farming), [Trading](Trading) and [Exploration](Exploration-and-Relics). Being registered is not proof of natural generation or a specific loot source. Uncraftable items can have other acquisition paths; the Creative catalog and privileged `/give` expose registered inventory items.
 
-Voxel Frontier features **365 registered items** and **355 block base types**.
+Detailed combat/armor values are in [Tools and Equipment](Tools-and-Equipment); food in [Survival Mechanics](Survival-Mechanics); conversions/fuels in [Smelting](Smelting). This splits the former eleven-column table without dropping those statistics.
 
-In the engine, blocks are represented as **32-bit state values**:
-* **Low 16 bits**: Stable block base type ID.
-* **High 16 bits**: Block properties (facing direction, power state, stair connection, half, open/closed).
+[A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [R](#r) · [S](#s) · [T](#t) · [V](#v) · [W](#w) · [Y](#y)
 
-![Item and Creative Inventory](https://raw.githubusercontent.com/BocchiTheTank131/Codex-Minecraft/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/docs/images/equipment-creative.png)
+## A
 
-*Historical equipment inventory capture; this image predates the current item-preview pipeline.*
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 273 | <a id="item-273"></a>Acacia Bench | 64 | — | AcaciaBench |
+| 169 | <a id="item-169"></a>Acacia Boat | 1 | — | Air |
+| 269 | <a id="item-269"></a>Acacia Button | 64 | — | AcaciaButton |
+| 272 | <a id="item-272"></a>Acacia Chair | 64 | — | AcaciaChair |
+| 267 | <a id="item-267"></a>Acacia Door | 64 | — | AcaciaDoor |
+| 264 | <a id="item-264"></a>Acacia Fence | 64 | — | AcaciaFence |
+| 265 | <a id="item-265"></a>Acacia Fence Gate | 64 | — | AcaciaFenceGate |
+| 111 | <a id="item-111"></a>Acacia Leaves | 64 | — | AcaciaLeaves |
+| 109 | <a id="item-109"></a>Acacia Log | 64 | — | AcaciaLog |
+| 110 | <a id="item-110"></a>Acacia Planks | 64 | — | AcaciaPlanks |
+| 270 | <a id="item-270"></a>Acacia Pressure Plate | 64 | — | AcaciaPressurePlate |
+| 275 | <a id="item-275"></a>Acacia Shelf | 64 | — | AcaciaShelf |
+| 274 | <a id="item-274"></a>Acacia Sign | 64 | — | AcaciaSign |
+| 263 | <a id="item-263"></a>Acacia Slab | 64 | — | AcaciaSlab |
+| 262 | <a id="item-262"></a>Acacia Stairs | 64 | — | AcaciaStairs |
+| 268 | <a id="item-268"></a>Acacia Stripped Log | 64 | — | AcaciaStrippedLog |
+| 271 | <a id="item-271"></a>Acacia Table | 64 | — | AcaciaTable |
+| 266 | <a id="item-266"></a>Acacia Trapdoor | 64 | — | AcaciaTrapdoor |
+| 333 | <a id="item-333"></a>Amber Glass Pane | 64 | — | AmberGlassPane |
+| 364 | <a id="item-364"></a>Ancient Explorer Tool | 1 | 1024 | Air |
+| 147 | <a id="item-147"></a>Ancient Seal | 16 | — | Air |
+| 351 | <a id="item-351"></a>AND Gate | 64 | — | AndGate |
+| 63 | <a id="item-63"></a>Andesite | 64 | — | Andesite |
+| 57 | <a id="item-57"></a>Apple | 64 | — | Air |
+| 361 | <a id="item-361"></a>Automatic Harvester | 64 | — | AutoHarvester |
 
-See the separate [Block Reference](Block-Reference) for all 355 base block types. Use browser Find to locate a name or ID.
+## B
 
-## Master Item Catalog (IDs 1 to 365)
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 176 | <a id="item-176"></a>Baked Potato | 64 | — | Air |
+| 126 | <a id="item-126"></a>Bamboo | 64 | — | Bamboo |
+| 340 | <a id="item-340"></a>Barrel | 64 | — | Barrel |
+| 339 | <a id="item-339"></a>Bed | 64 | — | Bed |
+| 141 | <a id="item-141"></a>Bedrock | 64 | — | Bedrock |
+| 177 | <a id="item-177"></a>Beetroot | 64 | — | Air |
+| 178 | <a id="item-178"></a>Beetroot Seeds | 64 | — | Air |
+| 201 | <a id="item-201"></a>Beetroot Soup | 1 | — | Air |
+| 231 | <a id="item-231"></a>Birch Bench | 64 | — | BirchBench |
+| 166 | <a id="item-166"></a>Birch Boat | 1 | — | Air |
+| 227 | <a id="item-227"></a>Birch Button | 64 | — | BirchButton |
+| 230 | <a id="item-230"></a>Birch Chair | 64 | — | BirchChair |
+| 225 | <a id="item-225"></a>Birch Door | 64 | — | BirchDoor |
+| 222 | <a id="item-222"></a>Birch Fence | 64 | — | BirchFence |
+| 223 | <a id="item-223"></a>Birch Fence Gate | 64 | — | BirchFenceGate |
+| 45 | <a id="item-45"></a>Birch Leaves | 64 | — | BirchLeaves |
+| 44 | <a id="item-44"></a>Birch Log | 64 | — | BirchLog |
+| 43 | <a id="item-43"></a>Birch Planks | 64 | — | BirchPlanks |
+| 228 | <a id="item-228"></a>Birch Pressure Plate | 64 | — | BirchPressurePlate |
+| 233 | <a id="item-233"></a>Birch Shelf | 64 | — | BirchShelf |
+| 232 | <a id="item-232"></a>Birch Sign | 64 | — | BirchSign |
+| 221 | <a id="item-221"></a>Birch Slab | 64 | — | BirchSlab |
+| 220 | <a id="item-220"></a>Birch Stairs | 64 | — | BirchStairs |
+| 226 | <a id="item-226"></a>Birch Stripped Log | 64 | — | BirchStrippedLog |
+| 229 | <a id="item-229"></a>Birch Table | 64 | — | BirchTable |
+| 224 | <a id="item-224"></a>Birch Trapdoor | 64 | — | BirchTrapdoor |
+| 119 | <a id="item-119"></a>Blue Ice | 64 | — | BlueIce |
+| 190 | <a id="item-190"></a>Bone Meal | 64 | — | Air |
+| 85 | <a id="item-85"></a>Book | 64 | — | Air |
+| 48 | <a id="item-48"></a>Bookshelf | 64 | — | Bookshelf |
+| 199 | <a id="item-199"></a>Bowl | 64 | — | Air |
+| 28 | <a id="item-28"></a>Bread | 64 | — | Air |
+| 87 | <a id="item-87"></a>Brick | 64 | — | Air |
+| 37 | <a id="item-37"></a>Bricks | 64 | — | Bricks |
+| 306 | <a id="item-306"></a>Bricks Slab | 64 | — | BricksSlab |
+| 305 | <a id="item-305"></a>Bricks Stairs | 64 | — | BricksStairs |
+| 307 | <a id="item-307"></a>Bricks Wall | 64 | — | BricksWall |
+| 131 | <a id="item-131"></a>Brown Mushroom | 64 | — | BrownMushroom |
+| 134 | <a id="item-134"></a>Brown Mushroom Block | 64 | — | BrownMushroomBlock |
+| 193 | <a id="item-193"></a>Bucket | 16 | — | Air |
 
-| ID | Item Name | Save ID | Max Stack | Tool Kind | Tier | Durability | Food / Sat | Attack Dmg (Cooldown) | Placed Block | Fuel (Sec) |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | **Grass** | 1 | 64 | None | - | - | - | - | Grass | - |
-| 2 | **Dirt** | 2 | 64 | None | - | - | - | - | Dirt | - |
-| 3 | **Stone** | 3 | 64 | None | - | - | - | - | Stone | - |
-| 4 | **Sand** | 4 | 64 | None | - | - | - | - | Sand | - |
-| 5 | **Log** | 5 | 64 | None | - | - | - | - | Log | - |
-| 6 | **Leaves** | 6 | 64 | None | - | - | - | - | Leaves | - |
-| 7 | **Water** | 7 | 64 | None | - | - | - | - | Water | - |
-| 8 | **Coal Ore** | 8 | 64 | None | - | - | - | - | Coal Ore | - |
-| 9 | **Iron Ore** | 9 | 64 | None | - | - | - | - | Iron Ore | - |
-| 10 | **Gold Ore** | 10 | 64 | None | - | - | - | - | Gold Ore | - |
-| 11 | **Copper Ore** | 11 | 64 | None | - | - | - | - | Copper Ore | - |
-| 12 | **Diamond Ore** | 12 | 64 | None | - | - | - | - | Diamond Ore | - |
-| 13 | **Planks** | 13 | 64 | None | - | - | - | - | Planks | - |
-| 14 | **Stick** | 14 | 64 | None | - | - | - | - | - | - |
-| 15 | **Crafting Table** | 15 | 64 | None | - | - | - | - | Crafting Table | - |
-| 16 | **Torch** | 16 | 64 | None | - | - | - | - | Torch | - |
-| 17 | **Wood Pickaxe** | 17 | 1 | Pickaxe | 1 | 60 | - | 3.75 (0.58s) | - | - |
-| 18 | **Stone Pickaxe** | 18 | 1 | Pickaxe | 2 | 132 | - | 5 (0.58s) | - | - |
-| 19 | **Iron Pickaxe** | 19 | 1 | Pickaxe | 3 | 251 | - | 6.25 (0.58s) | - | - |
-| 20 | **Wood Axe** | 20 | 1 | Axe | 1 | 60 | - | 6 (0.85s) | - | - |
-| 21 | **Stone Axe** | 21 | 1 | Axe | 2 | 132 | - | 8 (0.85s) | - | - |
-| 22 | **Iron Axe** | 22 | 1 | Axe | 3 | 251 | - | 10 (0.85s) | - | - |
-| 23 | **Wood Shovel** | 23 | 1 | Shovel | 1 | 60 | - | 3 (0.48s) | - | - |
-| 24 | **Stone Shovel** | 24 | 1 | Shovel | 2 | 132 | - | 4 (0.48s) | - | - |
-| 25 | **Iron Shovel** | 25 | 1 | Shovel | 3 | 251 | - | 5 (0.48s) | - | - |
-| 26 | **Seeds** | 26 | 64 | None | - | - | - | - | - | - |
-| 27 | **Wheat** | 27 | 64 | None | - | - | - | - | - | - |
-| 28 | **Bread** | 28 | 64 | None | - | - | 5 / 6 | - | - | - |
-| 29 | **Raw Meat** | 29 | 64 | None | - | - | 3 / 1.8 | - | - | - |
-| 30 | **Raw Beef** | 30 | 64 | None | - | - | 3 / 1.8 | - | - | - |
-| 31 | **Raw Pork** | 31 | 64 | None | - | - | 3 / 1.8 | - | - | - |
-| 32 | **Wool** | 32 | 64 | None | - | - | - | - | - | - |
-| 33 | **Cooked Beef** | 33 | 64 | None | - | - | 7 / 11.2 | - | - | - |
-| 34 | **Cooked Pork** | 34 | 64 | None | - | - | 7 / 11.2 | - | - | - |
-| 35 | **Cobblestone** | 35 | 64 | None | - | - | - | - | Cobblestone | - |
-| 36 | **Stone Bricks** | 36 | 64 | None | - | - | - | - | Stone Bricks | - |
-| 37 | **Bricks** | 37 | 64 | None | - | - | - | - | Bricks | - |
-| 38 | **Glass** | 38 | 64 | None | - | - | - | - | Glass | - |
-| 39 | **Gravel** | 39 | 64 | None | - | - | - | - | Gravel | - |
-| 40 | **Clay** | 40 | 64 | None | - | - | - | - | Clay | - |
-| 41 | **Snow** | 41 | 64 | None | - | - | - | - | Snow | - |
-| 42 | **Snow Block** | 42 | 64 | None | - | - | - | - | Snow Block | - |
-| 43 | **Birch Planks** | 43 | 64 | None | - | - | - | - | Birch Planks | - |
-| 44 | **Birch Log** | 44 | 64 | None | - | - | - | - | Birch Log | - |
-| 45 | **Birch Leaves** | 45 | 64 | None | - | - | - | - | Birch Leaves | - |
-| 46 | **Cactus** | 46 | 64 | None | - | - | - | - | Cactus | - |
-| 47 | **Furnace** | 47 | 64 | None | - | - | - | - | Furnace | - |
-| 48 | **Bookshelf** | 48 | 64 | None | - | - | - | - | Bookshelf | - |
-| 49 | **Wooden Door** | 49 | 64 | None | - | - | - | - | Wooden Door | - |
-| 50 | **Wooden Slab** | 50 | 64 | None | - | - | - | - | Wooden Slab | - |
-| 51 | **Stone Slab** | 51 | 64 | None | - | - | - | - | Stone Slab | - |
-| 52 | **Coal** | 52 | 64 | None | - | - | - | - | - | 40s |
-| 53 | **Iron Ingot** | 53 | 64 | None | - | - | - | - | - | - |
-| 54 | **Gold Ingot** | 54 | 64 | None | - | - | - | - | - | - |
-| 55 | **Diamond** | 55 | 64 | None | - | - | - | - | - | - |
-| 56 | **Copper Ingot** | 56 | 64 | None | - | - | - | - | - | - |
-| 57 | **Apple** | 57 | 64 | None | - | - | 4 / 2.4 | - | - | - |
-| 58 | **Leather** | 58 | 64 | None | - | - | - | - | - | - |
-| 59 | **Raw Mutton** | 59 | 64 | None | - | - | 3 / 1.8 | - | - | - |
-| 60 | **Cooked Mutton** | 60 | 64 | None | - | - | 7 / 9.6 | - | - | - |
-| 61 | **Granite** | 61 | 64 | None | - | - | - | - | Granite | - |
-| 62 | **Diorite** | 62 | 64 | None | - | - | - | - | Diorite | - |
-| 63 | **Andesite** | 63 | 64 | None | - | - | - | - | Andesite | - |
-| 64 | **Mossy Cobblestone** | 64 | 64 | None | - | - | - | - | Mossy Cobblestone | - |
-| 65 | **Mossy Stone Bricks** | 65 | 64 | None | - | - | - | - | Mossy Stone Bricks | - |
-| 66 | **Ice** | 66 | 64 | None | - | - | - | - | Ice | - |
-| 67 | **Mud** | 67 | 64 | None | - | - | - | - | Mud | - |
-| 68 | **Tall Grass** | 68 | 64 | None | - | - | - | - | Tall Grass | - |
-| 69 | **Red Flower** | 69 | 64 | None | - | - | - | - | Red Flower | - |
-| 70 | **Yellow Flower** | 70 | 64 | None | - | - | - | - | Yellow Flower | - |
-| 71 | **Ladder** | 71 | 64 | None | - | - | - | - | Ladder | - |
-| 72 | **Chest** | 72 | 64 | None | - | - | - | - | Chest | - |
-| 73 | **Gold Pickaxe** | 73 | 1 | Pickaxe | 1 | 33 | - | 3.75 (0.58s) | - | - |
-| 74 | **Gold Axe** | 74 | 1 | Axe | 1 | 33 | - | 6 (0.85s) | - | - |
-| 75 | **Gold Shovel** | 75 | 1 | Shovel | 1 | 33 | - | 3 (0.48s) | - | - |
-| 76 | **Diamond Pickaxe** | 76 | 1 | Pickaxe | 4 | 1561 | - | 7.5 (0.58s) | - | - |
-| 77 | **Diamond Axe** | 77 | 1 | Axe | 4 | 1561 | - | 12 (0.85s) | - | - |
-| 78 | **Diamond Shovel** | 78 | 1 | Shovel | 4 | 1561 | - | 6 (0.48s) | - | - |
-| 79 | **Wood Sword** | 79 | 1 | Sword | 1 | 60 | - | 4 (0.625s) | - | - |
-| 80 | **Stone Sword** | 80 | 1 | Sword | 2 | 132 | - | 5 (0.625s) | - | - |
-| 81 | **Iron Sword** | 81 | 1 | Sword | 3 | 251 | - | 6 (0.625s) | - | - |
-| 82 | **Gold Sword** | 82 | 1 | Sword | 1 | 33 | - | 4 (0.625s) | - | - |
-| 83 | **Diamond Sword** | 83 | 1 | Sword | 4 | 1561 | - | 7 (0.625s) | - | - |
-| 84 | **Paper** | 84 | 64 | None | - | - | - | - | - | - |
-| 85 | **Book** | 85 | 64 | None | - | - | - | - | - | - |
-| 86 | **Clay Ball** | 86 | 64 | None | - | - | - | - | - | - |
-| 87 | **Brick** | 87 | 64 | None | - | - | - | - | - | - |
-| 88 | **Snowball** | 88 | 64 | None | - | - | - | - | - | - |
-| 89 | **Charcoal** | 89 | 64 | None | - | - | - | - | - | 40s |
-| 90 | **Sugar Cane** | 90 | 64 | None | - | - | - | - | Sugar Cane | - |
-| 91 | **Vine** | 91 | 64 | None | - | - | - | - | Vine | - |
-| 92 | **Coal Block** | 92 | 64 | None | - | - | - | - | Coal Block | 400s |
-| 93 | **Iron Block** | 93 | 64 | None | - | - | - | - | Iron Block | - |
-| 94 | **Gold Block** | 94 | 64 | None | - | - | - | - | Gold Block | - |
-| 95 | **Copper Block** | 95 | 64 | None | - | - | - | - | Copper Block | - |
-| 96 | **Diamond Block** | 96 | 64 | None | - | - | - | - | Diamond Block | - |
-| 97 | **Hay Bale** | 97 | 64 | None | - | - | - | - | Hay Bale | - |
-| 98 | **Sandstone** | 98 | 64 | None | - | - | - | - | Sandstone | - |
-| 99 | **Polished Granite** | 99 | 64 | None | - | - | - | - | Polished Granite | - |
-| 100 | **Polished Diorite** | 100 | 64 | None | - | - | - | - | Polished Diorite | - |
-| 101 | **Polished Andesite** | 101 | 64 | None | - | - | - | - | Polished Andesite | - |
-| 102 | **Lightning Rod** | 102 | 64 | None | - | - | - | - | Lightning Rod | - |
-| 103 | **Spruce Log** | 103 | 64 | None | - | - | - | - | Spruce Log | 6s |
-| 104 | **Spruce Planks** | 104 | 64 | None | - | - | - | - | Spruce Planks | 6s |
-| 105 | **Spruce Leaves** | 105 | 64 | None | - | - | - | - | Spruce Leaves | - |
-| 106 | **Jungle Log** | 106 | 64 | None | - | - | - | - | Jungle Log | 6s |
-| 107 | **Jungle Planks** | 107 | 64 | None | - | - | - | - | Jungle Planks | 6s |
-| 108 | **Jungle Leaves** | 108 | 64 | None | - | - | - | - | Jungle Leaves | - |
-| 109 | **Acacia Log** | 109 | 64 | None | - | - | - | - | Acacia Log | 6s |
-| 110 | **Acacia Planks** | 110 | 64 | None | - | - | - | - | Acacia Planks | 6s |
-| 111 | **Acacia Leaves** | 111 | 64 | None | - | - | - | - | Acacia Leaves | - |
-| 112 | **Dark Oak Log** | 112 | 64 | None | - | - | - | - | Dark Oak Log | 6s |
-| 113 | **Dark Oak Planks** | 113 | 64 | None | - | - | - | - | Dark Oak Planks | 6s |
-| 114 | **Dark Oak Leaves** | 114 | 64 | None | - | - | - | - | Dark Oak Leaves | - |
-| 115 | **Podzol** | 115 | 64 | None | - | - | - | - | Podzol | - |
-| 116 | **Mycelium** | 116 | 64 | None | - | - | - | - | Mycelium | - |
-| 117 | **Coarse Dirt** | 117 | 64 | None | - | - | - | - | Coarse Dirt | - |
-| 118 | **Packed Ice** | 118 | 64 | None | - | - | - | - | Packed Ice | - |
-| 119 | **Blue Ice** | 119 | 64 | None | - | - | - | - | Blue Ice | - |
-| 120 | **Terracotta** | 120 | 64 | None | - | - | - | - | Terracotta | - |
-| 121 | **Terracotta Red** | 121 | 64 | None | - | - | - | - | Terracotta Red | - |
-| 122 | **Terracotta Orange** | 122 | 64 | None | - | - | - | - | Terracotta Orange | - |
-| 123 | **Terracotta Yellow** | 123 | 64 | None | - | - | - | - | Terracotta Yellow | - |
-| 124 | **Terracotta White** | 124 | 64 | None | - | - | - | - | Terracotta White | - |
-| 125 | **Terracotta Brown** | 125 | 64 | None | - | - | - | - | Terracotta Brown | - |
-| 126 | **Bamboo** | 126 | 64 | None | - | - | - | - | Bamboo | - |
-| 127 | **Fern** | 127 | 64 | None | - | - | - | - | Fern | - |
-| 128 | **Dead Bush** | 128 | 64 | None | - | - | - | - | Dead Bush | - |
-| 129 | **Lily Pad** | 129 | 64 | None | - | - | - | - | Lily Pad | - |
-| 130 | **Red Mushroom** | 130 | 64 | None | - | - | - | - | Red Mushroom | - |
-| 131 | **Brown Mushroom** | 131 | 64 | None | - | - | - | - | Brown Mushroom | - |
-| 132 | **Mushroom Stem** | 132 | 64 | None | - | - | - | - | Mushroom Stem | - |
-| 133 | **Red Mushroom Block** | 133 | 64 | None | - | - | - | - | Red Mushroom Block | - |
-| 134 | **Brown Mushroom Block** | 134 | 64 | None | - | - | - | - | Brown Mushroom Block | - |
-| 135 | **Deepslate** | 135 | 64 | None | - | - | - | - | Deepslate | - |
-| 136 | **Deepslate Coal Ore** | 136 | 64 | None | - | - | - | - | Deepslate Coal Ore | - |
-| 137 | **Deepslate Iron Ore** | 137 | 64 | None | - | - | - | - | Deepslate Iron Ore | - |
-| 138 | **Deepslate Copper Ore** | 138 | 64 | None | - | - | - | - | Deepslate Copper Ore | - |
-| 139 | **Deepslate Gold Ore** | 139 | 64 | None | - | - | - | - | Deepslate Gold Ore | - |
-| 140 | **Deepslate Diamond Ore** | 140 | 64 | None | - | - | - | - | Deepslate Diamond Ore | - |
-| 141 | **Bedrock** | 141 | 64 | None | - | - | - | - | Bedrock | - |
-| 142 | **Lava** | 142 | 64 | None | - | - | - | - | Lava | - |
-| 143 | **Cobweb** | 143 | 64 | None | - | - | - | - | Cobweb | - |
-| 144 | **Cracked Stone Bricks** | 144 | 64 | None | - | - | - | - | Cracked Stone Bricks | - |
-| 145 | **Surveyor Token** | 145 | 16 | None | - | - | - | - | - | - |
-| 146 | **Cavern Shard** | 146 | 16 | None | - | - | - | - | - | - |
-| 147 | **Ancient Seal** | 147 | 16 | None | - | - | - | - | - | - |
-| 148 | **Leather Helmet** | 148 | 1 | None | - | 55 | - | - | - | - |
-| 149 | **Leather Chestplate** | 149 | 1 | None | - | 80 | - | - | - | - |
-| 150 | **Leather Leggings** | 150 | 1 | None | - | 75 | - | - | - | - |
-| 151 | **Leather Boots** | 151 | 1 | None | - | 65 | - | - | - | - |
-| 152 | **Gold Helmet** | 152 | 1 | None | - | 77 | - | - | - | - |
-| 153 | **Gold Chestplate** | 153 | 1 | None | - | 112 | - | - | - | - |
-| 154 | **Gold Leggings** | 154 | 1 | None | - | 105 | - | - | - | - |
-| 155 | **Gold Boots** | 155 | 1 | None | - | 91 | - | - | - | - |
-| 156 | **Iron Helmet** | 156 | 1 | None | - | 165 | - | - | - | - |
-| 157 | **Iron Chestplate** | 157 | 1 | None | - | 240 | - | - | - | - |
-| 158 | **Iron Leggings** | 158 | 1 | None | - | 225 | - | - | - | - |
-| 159 | **Iron Boots** | 159 | 1 | None | - | 195 | - | - | - | - |
-| 160 | **Diamond Helmet** | 160 | 1 | None | - | 363 | - | - | - | - |
-| 161 | **Diamond Chestplate** | 161 | 1 | None | - | 528 | - | - | - | - |
-| 162 | **Diamond Leggings** | 162 | 1 | None | - | 495 | - | - | - | - |
-| 163 | **Diamond Boots** | 163 | 1 | None | - | 429 | - | - | - | - |
-| 164 | **Shield** | 164 | 1 | None | - | 336 | - | - | - | - |
-| 165 | **Oak Boat** | 165 | 1 | None | - | - | - | - | - | - |
-| 166 | **Birch Boat** | 166 | 1 | None | - | - | - | - | - | - |
-| 167 | **Spruce Boat** | 167 | 1 | None | - | - | - | - | - | - |
-| 168 | **Jungle Boat** | 168 | 1 | None | - | - | - | - | - | - |
-| 169 | **Acacia Boat** | 169 | 1 | None | - | - | - | - | - | - |
-| 170 | **Dark Oak Boat** | 170 | 1 | None | - | - | - | - | - | - |
-| 171 | **Empty Map** | 171 | 1 | None | - | - | - | - | - | - |
-| 172 | **Filled Map** | 172 | 1 | None | - | - | - | - | - | - |
-| 173 | **Compass** | 173 | 64 | None | - | - | - | - | - | - |
-| 174 | **Carrot** | 174 | 64 | None | - | - | 3 / 3.6 | - | - | - |
-| 175 | **Potato** | 175 | 64 | None | - | - | 1 / 0.6 | - | - | - |
-| 176 | **Baked Potato** | 176 | 64 | None | - | - | 5 / 6 | - | - | - |
-| 177 | **Beetroot** | 177 | 64 | None | - | - | 1 / 1.2 | - | - | - |
-| 178 | **Beetroot Seeds** | 178 | 64 | None | - | - | - | - | - | - |
-| 179 | **Pumpkin Seeds** | 179 | 64 | None | - | - | - | - | - | - |
-| 180 | **Pumpkin** | 180 | 64 | None | - | - | - | - | Pumpkin | - |
-| 181 | **Melon Seeds** | 181 | 64 | None | - | - | - | - | - | - |
-| 182 | **Melon** | 182 | 64 | None | - | - | - | - | Melon | - |
-| 183 | **Melon Slice** | 183 | 64 | None | - | - | 2 / 1.2 | - | - | - |
-| 184 | **Sweet Berries** | 184 | 64 | None | - | - | 2 / 1 | - | - | - |
-| 185 | **Wood Hoe** | 185 | 1 | Hoe | 1 | 60 | - | - | - | - |
-| 186 | **Stone Hoe** | 186 | 1 | Hoe | 2 | 132 | - | - | - | - |
-| 187 | **Iron Hoe** | 187 | 1 | Hoe | 3 | 251 | - | - | - | - |
-| 188 | **Gold Hoe** | 188 | 1 | Hoe | 4 | 33 | - | - | - | - |
-| 189 | **Diamond Hoe** | 189 | 1 | Hoe | 5 | 1561 | - | - | - | - |
-| 190 | **Bone Meal** | 190 | 64 | None | - | - | - | - | - | - |
-| 191 | **Composter** | 191 | 64 | None | - | - | - | - | Composter | - |
-| 192 | **Shears** | 192 | 1 | Shears | - | 238 | - | - | - | - |
-| 193 | **Bucket** | 193 | 16 | None | - | - | - | - | - | - |
-| 194 | **Milk Bucket** | 194 | 1 | None | - | - | 2 / 0 | - | - | - |
-| 195 | **Egg** | 195 | 64 | None | - | - | - | - | - | - |
-| 196 | **Raw Chicken** | 196 | 64 | None | - | - | 2 / 1.2 | - | - | - |
-| 197 | **Cooked Chicken** | 197 | 64 | None | - | - | 6 / 7.2 | - | - | - |
-| 198 | **Feather** | 198 | 64 | None | - | - | - | - | - | - |
-| 199 | **Bowl** | 199 | 64 | None | - | - | - | - | - | - |
-| 200 | **Sugar** | 200 | 64 | None | - | - | - | - | - | - |
-| 201 | **Beetroot Soup** | 201 | 1 | None | - | - | 6 / 7.2 | - | - | - |
-| 202 | **Mushroom Stew** | 202 | 1 | None | - | - | 6 / 7.2 | - | - | - |
-| 203 | **Pumpkin Pie** | 203 | 64 | None | - | - | 8 / 4.8 | - | - | - |
-| 204 | **Cookie** | 204 | 64 | None | - | - | 2 / 0.4 | - | - | - |
-| 205 | **Vegetable Stew** | 205 | 1 | None | - | - | 8 / 10 | - | - | - |
-| 206 | **Oak Stairs** | 206 | 64 | None | - | - | - | - | Oak Stairs | - |
-| 207 | **Oak Slab** | 207 | 64 | None | - | - | - | - | Oak Slab | - |
-| 208 | **Oak Fence** | 208 | 64 | None | - | - | - | - | Oak Fence | - |
-| 209 | **Oak Fence Gate** | 209 | 64 | None | - | - | - | - | Oak Fence Gate | - |
-| 210 | **Oak Trapdoor** | 210 | 64 | None | - | - | - | - | Oak Trapdoor | - |
-| 211 | **Oak Door** | 211 | 64 | None | - | - | - | - | Oak Door | - |
-| 212 | **Oak Stripped Log** | 212 | 64 | None | - | - | - | - | Oak Stripped Log | - |
-| 213 | **Oak Button** | 213 | 64 | None | - | - | - | - | Oak Button | - |
-| 214 | **Oak Pressure Plate** | 214 | 64 | None | - | - | - | - | Oak Pressure Plate | - |
-| 215 | **Oak Table** | 215 | 64 | None | - | - | - | - | Oak Table | - |
-| 216 | **Oak Chair** | 216 | 64 | None | - | - | - | - | Oak Chair | - |
-| 217 | **Oak Bench** | 217 | 64 | None | - | - | - | - | Oak Bench | - |
-| 218 | **Oak Sign** | 218 | 64 | None | - | - | - | - | Oak Sign | - |
-| 219 | **Oak Shelf** | 219 | 64 | None | - | - | - | - | Oak Shelf | - |
-| 220 | **Birch Stairs** | 220 | 64 | None | - | - | - | - | Birch Stairs | - |
-| 221 | **Birch Slab** | 221 | 64 | None | - | - | - | - | Birch Slab | - |
-| 222 | **Birch Fence** | 222 | 64 | None | - | - | - | - | Birch Fence | - |
-| 223 | **Birch Fence Gate** | 223 | 64 | None | - | - | - | - | Birch Fence Gate | - |
-| 224 | **Birch Trapdoor** | 224 | 64 | None | - | - | - | - | Birch Trapdoor | - |
-| 225 | **Birch Door** | 225 | 64 | None | - | - | - | - | Birch Door | - |
-| 226 | **Birch Stripped Log** | 226 | 64 | None | - | - | - | - | Birch Stripped Log | - |
-| 227 | **Birch Button** | 227 | 64 | None | - | - | - | - | Birch Button | - |
-| 228 | **Birch Pressure Plate** | 228 | 64 | None | - | - | - | - | Birch Pressure Plate | - |
-| 229 | **Birch Table** | 229 | 64 | None | - | - | - | - | Birch Table | - |
-| 230 | **Birch Chair** | 230 | 64 | None | - | - | - | - | Birch Chair | - |
-| 231 | **Birch Bench** | 231 | 64 | None | - | - | - | - | Birch Bench | - |
-| 232 | **Birch Sign** | 232 | 64 | None | - | - | - | - | Birch Sign | - |
-| 233 | **Birch Shelf** | 233 | 64 | None | - | - | - | - | Birch Shelf | - |
-| 234 | **Spruce Stairs** | 234 | 64 | None | - | - | - | - | Spruce Stairs | - |
-| 235 | **Spruce Slab** | 235 | 64 | None | - | - | - | - | Spruce Slab | - |
-| 236 | **Spruce Fence** | 236 | 64 | None | - | - | - | - | Spruce Fence | - |
-| 237 | **Spruce Fence Gate** | 237 | 64 | None | - | - | - | - | Spruce Fence Gate | - |
-| 238 | **Spruce Trapdoor** | 238 | 64 | None | - | - | - | - | Spruce Trapdoor | - |
-| 239 | **Spruce Door** | 239 | 64 | None | - | - | - | - | Spruce Door | - |
-| 240 | **Spruce Stripped Log** | 240 | 64 | None | - | - | - | - | Spruce Stripped Log | - |
-| 241 | **Spruce Button** | 241 | 64 | None | - | - | - | - | Spruce Button | - |
-| 242 | **Spruce Pressure Plate** | 242 | 64 | None | - | - | - | - | Spruce Pressure Plate | - |
-| 243 | **Spruce Table** | 243 | 64 | None | - | - | - | - | Spruce Table | - |
-| 244 | **Spruce Chair** | 244 | 64 | None | - | - | - | - | Spruce Chair | - |
-| 245 | **Spruce Bench** | 245 | 64 | None | - | - | - | - | Spruce Bench | - |
-| 246 | **Spruce Sign** | 246 | 64 | None | - | - | - | - | Spruce Sign | - |
-| 247 | **Spruce Shelf** | 247 | 64 | None | - | - | - | - | Spruce Shelf | - |
-| 248 | **Jungle Stairs** | 248 | 64 | None | - | - | - | - | Jungle Stairs | - |
-| 249 | **Jungle Slab** | 249 | 64 | None | - | - | - | - | Jungle Slab | - |
-| 250 | **Jungle Fence** | 250 | 64 | None | - | - | - | - | Jungle Fence | - |
-| 251 | **Jungle Fence Gate** | 251 | 64 | None | - | - | - | - | Jungle Fence Gate | - |
-| 252 | **Jungle Trapdoor** | 252 | 64 | None | - | - | - | - | Jungle Trapdoor | - |
-| 253 | **Jungle Door** | 253 | 64 | None | - | - | - | - | Jungle Door | - |
-| 254 | **Jungle Stripped Log** | 254 | 64 | None | - | - | - | - | Jungle Stripped Log | - |
-| 255 | **Jungle Button** | 255 | 64 | None | - | - | - | - | Jungle Button | - |
-| 256 | **Jungle Pressure Plate** | 256 | 64 | None | - | - | - | - | Jungle Pressure Plate | - |
-| 257 | **Jungle Table** | 257 | 64 | None | - | - | - | - | Jungle Table | - |
-| 258 | **Jungle Chair** | 258 | 64 | None | - | - | - | - | Jungle Chair | - |
-| 259 | **Jungle Bench** | 259 | 64 | None | - | - | - | - | Jungle Bench | - |
-| 260 | **Jungle Sign** | 260 | 64 | None | - | - | - | - | Jungle Sign | - |
-| 261 | **Jungle Shelf** | 261 | 64 | None | - | - | - | - | Jungle Shelf | - |
-| 262 | **Acacia Stairs** | 262 | 64 | None | - | - | - | - | Acacia Stairs | - |
-| 263 | **Acacia Slab** | 263 | 64 | None | - | - | - | - | Acacia Slab | - |
-| 264 | **Acacia Fence** | 264 | 64 | None | - | - | - | - | Acacia Fence | - |
-| 265 | **Acacia Fence Gate** | 265 | 64 | None | - | - | - | - | Acacia Fence Gate | - |
-| 266 | **Acacia Trapdoor** | 266 | 64 | None | - | - | - | - | Acacia Trapdoor | - |
-| 267 | **Acacia Door** | 267 | 64 | None | - | - | - | - | Acacia Door | - |
-| 268 | **Acacia Stripped Log** | 268 | 64 | None | - | - | - | - | Acacia Stripped Log | - |
-| 269 | **Acacia Button** | 269 | 64 | None | - | - | - | - | Acacia Button | - |
-| 270 | **Acacia Pressure Plate** | 270 | 64 | None | - | - | - | - | Acacia Pressure Plate | - |
-| 271 | **Acacia Table** | 271 | 64 | None | - | - | - | - | Acacia Table | - |
-| 272 | **Acacia Chair** | 272 | 64 | None | - | - | - | - | Acacia Chair | - |
-| 273 | **Acacia Bench** | 273 | 64 | None | - | - | - | - | Acacia Bench | - |
-| 274 | **Acacia Sign** | 274 | 64 | None | - | - | - | - | Acacia Sign | - |
-| 275 | **Acacia Shelf** | 275 | 64 | None | - | - | - | - | Acacia Shelf | - |
-| 276 | **Dark Oak Stairs** | 276 | 64 | None | - | - | - | - | Dark Oak Stairs | - |
-| 277 | **Dark Oak Slab** | 277 | 64 | None | - | - | - | - | Dark Oak Slab | - |
-| 278 | **Dark Oak Fence** | 278 | 64 | None | - | - | - | - | Dark Oak Fence | - |
-| 279 | **Dark Oak Fence Gate** | 279 | 64 | None | - | - | - | - | Dark Oak Fence Gate | - |
-| 280 | **Dark Oak Trapdoor** | 280 | 64 | None | - | - | - | - | Dark Oak Trapdoor | - |
-| 281 | **Dark Oak Door** | 281 | 64 | None | - | - | - | - | Dark Oak Door | - |
-| 282 | **Dark Oak Stripped Log** | 282 | 64 | None | - | - | - | - | Dark Oak Stripped Log | - |
-| 283 | **Dark Oak Button** | 283 | 64 | None | - | - | - | - | Dark Oak Button | - |
-| 284 | **Dark Oak Pressure Plate** | 284 | 64 | None | - | - | - | - | Dark Oak Pressure Plate | - |
-| 285 | **Dark Oak Table** | 285 | 64 | None | - | - | - | - | Dark Oak Table | - |
-| 286 | **Dark Oak Chair** | 286 | 64 | None | - | - | - | - | Dark Oak Chair | - |
-| 287 | **Dark Oak Bench** | 287 | 64 | None | - | - | - | - | Dark Oak Bench | - |
-| 288 | **Dark Oak Sign** | 288 | 64 | None | - | - | - | - | Dark Oak Sign | - |
-| 289 | **Dark Oak Shelf** | 289 | 64 | None | - | - | - | - | Dark Oak Shelf | - |
-| 290 | **Cobblestone Stairs** | 290 | 64 | None | - | - | - | - | Cobblestone Stairs | - |
-| 291 | **Cobblestone Slab** | 291 | 64 | None | - | - | - | - | Cobblestone Slab | - |
-| 292 | **Cobblestone Wall** | 292 | 64 | None | - | - | - | - | Cobblestone Wall | - |
-| 293 | **Stone Stairs** | 293 | 64 | None | - | - | - | - | Stone Stairs | - |
-| 294 | **Stone Cut Slab** | 294 | 64 | None | - | - | - | - | Stone Cut Slab | - |
-| 295 | **Stone Wall** | 295 | 64 | None | - | - | - | - | Stone Wall | - |
-| 296 | **Stone Bricks Stairs** | 296 | 64 | None | - | - | - | - | Stone Bricks Stairs | - |
-| 297 | **Stone Bricks Slab** | 297 | 64 | None | - | - | - | - | Stone Bricks Slab | - |
-| 298 | **Stone Bricks Wall** | 298 | 64 | None | - | - | - | - | Stone Bricks Wall | - |
-| 299 | **Mossy Cobblestone Stairs** | 299 | 64 | None | - | - | - | - | Mossy Cobblestone Stairs | - |
-| 300 | **Mossy Cobblestone Slab** | 300 | 64 | None | - | - | - | - | Mossy Cobblestone Slab | - |
-| 301 | **Mossy Cobblestone Wall** | 301 | 64 | None | - | - | - | - | Mossy Cobblestone Wall | - |
-| 302 | **Mossy Stone Bricks Stairs** | 302 | 64 | None | - | - | - | - | Mossy Stone Bricks Stairs | - |
-| 303 | **Mossy Stone Bricks Slab** | 303 | 64 | None | - | - | - | - | Mossy Stone Bricks Slab | - |
-| 304 | **Mossy Stone Bricks Wall** | 304 | 64 | None | - | - | - | - | Mossy Stone Bricks Wall | - |
-| 305 | **Bricks Stairs** | 305 | 64 | None | - | - | - | - | Bricks Stairs | - |
-| 306 | **Bricks Slab** | 306 | 64 | None | - | - | - | - | Bricks Slab | - |
-| 307 | **Bricks Wall** | 307 | 64 | None | - | - | - | - | Bricks Wall | - |
-| 308 | **Sandstone Stairs** | 308 | 64 | None | - | - | - | - | Sandstone Stairs | - |
-| 309 | **Sandstone Slab** | 309 | 64 | None | - | - | - | - | Sandstone Slab | - |
-| 310 | **Sandstone Wall** | 310 | 64 | None | - | - | - | - | Sandstone Wall | - |
-| 311 | **Deepslate Stairs** | 311 | 64 | None | - | - | - | - | Deepslate Stairs | - |
-| 312 | **Deepslate Slab** | 312 | 64 | None | - | - | - | - | Deepslate Slab | - |
-| 313 | **Deepslate Wall** | 313 | 64 | None | - | - | - | - | Deepslate Wall | - |
-| 314 | **Polished Granite Stairs** | 314 | 64 | None | - | - | - | - | Polished Granite Stairs | - |
-| 315 | **Polished Granite Slab** | 315 | 64 | None | - | - | - | - | Polished Granite Slab | - |
-| 316 | **Polished Granite Wall** | 316 | 64 | None | - | - | - | - | Polished Granite Wall | - |
-| 317 | **Polished Diorite Stairs** | 317 | 64 | None | - | - | - | - | Polished Diorite Stairs | - |
-| 318 | **Polished Diorite Slab** | 318 | 64 | None | - | - | - | - | Polished Diorite Slab | - |
-| 319 | **Polished Diorite Wall** | 319 | 64 | None | - | - | - | - | Polished Diorite Wall | - |
-| 320 | **Polished Andesite Stairs** | 320 | 64 | None | - | - | - | - | Polished Andesite Stairs | - |
-| 321 | **Polished Andesite Slab** | 321 | 64 | None | - | - | - | - | Polished Andesite Slab | - |
-| 322 | **Polished Andesite Wall** | 322 | 64 | None | - | - | - | - | Polished Andesite Wall | - |
-| 323 | **Chiseled Stone Bricks** | 323 | 64 | None | - | - | - | - | Chiseled Stone Bricks | - |
-| 324 | **Smooth Stone** | 324 | 64 | None | - | - | - | - | Smooth Stone | - |
-| 325 | **Smooth Sandstone** | 325 | 64 | None | - | - | - | - | Smooth Sandstone | - |
-| 326 | **Cut Sandstone** | 326 | 64 | None | - | - | - | - | Cut Sandstone | - |
-| 327 | **Polished Deepslate** | 327 | 64 | None | - | - | - | - | Polished Deepslate | - |
-| 328 | **Deepslate Bricks** | 328 | 64 | None | - | - | - | - | Deepslate Bricks | - |
-| 329 | **Cracked Deepslate Bricks** | 329 | 64 | None | - | - | - | - | Cracked Deepslate Bricks | - |
-| 330 | **Roof Shingles** | 330 | 64 | None | - | - | - | - | Roof Shingles | - |
-| 331 | **Glass Pane** | 331 | 64 | None | - | - | - | - | Glass Pane | - |
-| 332 | **Rose Glass Pane** | 332 | 64 | None | - | - | - | - | Rose Glass Pane | - |
-| 333 | **Amber Glass Pane** | 333 | 64 | None | - | - | - | - | Amber Glass Pane | - |
-| 334 | **Smoked Glass Pane** | 334 | 64 | None | - | - | - | - | Smoked Glass Pane | - |
-| 335 | **Lantern** | 335 | 64 | None | - | - | - | - | Lantern | - |
-| 336 | **Chain** | 336 | 64 | None | - | - | - | - | Chain | - |
-| 337 | **Candle** | 337 | 64 | None | - | - | - | - | Candle | - |
-| 338 | **Campfire** | 338 | 64 | None | - | - | - | - | Campfire | - |
-| 339 | **Bed** | 339 | 64 | None | - | - | - | - | Bed | - |
-| 340 | **Barrel** | 340 | 64 | None | - | - | - | - | Barrel | - |
-| 341 | **Painting** | 341 | 64 | None | - | - | - | - | Painting | - |
-| 342 | **Item Frame** | 342 | 64 | None | - | - | - | - | Item Frame | - |
-| 343 | **Flower Pot** | 343 | 64 | None | - | - | - | - | Flower Pot | - |
-| 344 | **Carpet** | 344 | 64 | None | - | - | - | - | Carpet | - |
-| 345 | **Dirt Path** | 345 | 64 | None | - | - | - | - | Dirt Path | - |
-| 346 | **Stone Paving** | 346 | 64 | None | - | - | - | - | Stone Paving | - |
-| 347 | **Scaffold** | 347 | 64 | None | - | - | - | - | Scaffold | - |
-| 348 | **Power Wire** | 348 | 64 | None | - | - | - | - | Power Wire | - |
-| 349 | **Lever** | 349 | 64 | None | - | - | - | - | Lever | - |
-| 350 | **Repeater** | 350 | 64 | None | - | - | - | - | Repeater | - |
-| 351 | **AND Gate** | 351 | 64 | None | - | - | - | - | AND Gate | - |
-| 352 | **OR Gate** | 352 | 64 | None | - | - | - | - | OR Gate | - |
-| 353 | **NOT Gate** | 353 | 64 | None | - | - | - | - | NOT Gate | - |
-| 354 | **Powered Lamp** | 354 | 64 | None | - | - | - | - | Powered Lamp | - |
-| 355 | **Hopper** | 355 | 64 | None | - | - | - | - | Hopper | - |
-| 356 | **Piston** | 356 | 64 | None | - | - | - | - | Piston | - |
-| 357 | **Sticky Piston** | 357 | 64 | None | - | - | - | - | Sticky Piston | - |
-| 358 | **Daylight Sensor** | 358 | 64 | None | - | - | - | - | Daylight Sensor | - |
-| 359 | **Observer** | 359 | 64 | None | - | - | - | - | Observer | - |
-| 360 | **Crop Sensor** | 360 | 64 | None | - | - | - | - | Crop Sensor | - |
-| 361 | **Automatic Harvester** | 361 | 64 | None | - | - | - | - | Automatic Harvester | - |
-| 362 | **Surveyor Compass** | 362 | 1 | None | - | 96 | - | - | - | - |
-| 363 | **Echo Lantern** | 363 | 1 | None | - | 64 | - | - | - | - |
-| 364 | **Ancient Explorer Tool** | 364 | 1 | Pickaxe | 3 | 1024 | - | 5 (0.58s) | - | - |
-| 365 | **Resonant Core** | 365 | 16 | None | - | - | - | - | - | - |
+## C
 
-## Key Item Categories
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 46 | <a id="item-46"></a>Cactus | 64 | — | Cactus |
+| 338 | <a id="item-338"></a>Campfire | 64 | — | Campfire |
+| 337 | <a id="item-337"></a>Candle | 64 | — | Candle |
+| 344 | <a id="item-344"></a>Carpet | 64 | — | Carpet |
+| 174 | <a id="item-174"></a>Carrot | 64 | — | Air |
+| 146 | <a id="item-146"></a>Cavern Shard | 16 | — | Air |
+| 336 | <a id="item-336"></a>Chain | 64 | — | Chain |
+| 89 | <a id="item-89"></a>Charcoal | 64 | — | Air |
+| 72 | <a id="item-72"></a>Chest | 64 | — | Chest |
+| 323 | <a id="item-323"></a>Chiseled Stone Bricks | 64 | — | ChiseledStoneBricks |
+| 40 | <a id="item-40"></a>Clay | 64 | — | Clay |
+| 86 | <a id="item-86"></a>Clay Ball | 64 | — | Air |
+| 52 | <a id="item-52"></a>Coal | 64 | — | Air |
+| 92 | <a id="item-92"></a>Coal Block | 64 | — | CoalBlock |
+| 8 | <a id="item-8"></a>Coal Ore | 64 | — | CoalOre |
+| 117 | <a id="item-117"></a>Coarse Dirt | 64 | — | CoarseDirt |
+| 35 | <a id="item-35"></a>Cobblestone | 64 | — | Cobblestone |
+| 291 | <a id="item-291"></a>Cobblestone Slab | 64 | — | CobblestoneSlab |
+| 290 | <a id="item-290"></a>Cobblestone Stairs | 64 | — | CobblestoneStairs |
+| 292 | <a id="item-292"></a>Cobblestone Wall | 64 | — | CobblestoneWall |
+| 143 | <a id="item-143"></a>Cobweb | 64 | — | Cobweb |
+| 173 | <a id="item-173"></a>Compass | 64 | — | Air |
+| 191 | <a id="item-191"></a>Composter | 64 | — | Composter0 |
+| 33 | <a id="item-33"></a>Cooked Beef | 64 | — | Air |
+| 197 | <a id="item-197"></a>Cooked Chicken | 64 | — | Air |
+| 60 | <a id="item-60"></a>Cooked Mutton | 64 | — | Air |
+| 34 | <a id="item-34"></a>Cooked Pork | 64 | — | Air |
+| 204 | <a id="item-204"></a>Cookie | 64 | — | Air |
+| 95 | <a id="item-95"></a>Copper Block | 64 | — | CopperBlock |
+| 56 | <a id="item-56"></a>Copper Ingot | 64 | — | Air |
+| 11 | <a id="item-11"></a>Copper Ore | 64 | — | CopperOre |
+| 329 | <a id="item-329"></a>Cracked Deepslate Bricks | 64 | — | CrackedDeepslateBricks |
+| 144 | <a id="item-144"></a>Cracked Stone Bricks | 64 | — | CrackedStoneBricks |
+| 15 | <a id="item-15"></a>Crafting Table | 64 | — | CraftingTable |
+| 360 | <a id="item-360"></a>Crop Sensor | 64 | — | CropSensor |
+| 326 | <a id="item-326"></a>Cut Sandstone | 64 | — | CutSandstone |
 
-* **Building Materials**: Wood families (Oak, Birch, Spruce, Jungle, Acacia, Dark Oak), Stone varieties (Cobblestone, Stone Bricks, Mossy, Cracked, Chiseled), Deepslate variants, Terracotta, Glass, Sandstone.
-* **Tools & Combat**: Pickaxes, Axes, Shovels, Swords, Hoes across 5 standard tiers plus the Ancient Explorer Tool; Leather, Gold, Iron, and Diamond armor sets; Shield.
-* **Agriculture & Nutrition**: Seeds, Wheat, Bread, Meats, Stews, Pies, Berries, Milk, Composter, Shears.
-* **Automation & Redstone**: Power Wire, Lever, Buttons, Pressure Plates, Repeater, Logic Gates (AND, OR, NOT), Power Lamp, Hopper, Pistons, Sensors, Auto-Harvester.
-* **Transportation & Navigation**: 6 Boat varieties, Compass, Empty Map, Filled Map, Waypoints.
-* **Exploration & Relics**: Surveyor Token, Cavern Shard, Ancient Seal, Surveyor Compass, Echo Lantern, Resonant Core.
+## D
 
-## Related Pages
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 287 | <a id="item-287"></a>Dark Oak Bench | 64 | — | DarkOakBench |
+| 170 | <a id="item-170"></a>Dark Oak Boat | 1 | — | Air |
+| 283 | <a id="item-283"></a>Dark Oak Button | 64 | — | DarkOakButton |
+| 286 | <a id="item-286"></a>Dark Oak Chair | 64 | — | DarkOakChair |
+| 281 | <a id="item-281"></a>Dark Oak Door | 64 | — | DarkOakDoor |
+| 278 | <a id="item-278"></a>Dark Oak Fence | 64 | — | DarkOakFence |
+| 279 | <a id="item-279"></a>Dark Oak Fence Gate | 64 | — | DarkOakFenceGate |
+| 114 | <a id="item-114"></a>Dark Oak Leaves | 64 | — | DarkOakLeaves |
+| 112 | <a id="item-112"></a>Dark Oak Log | 64 | — | DarkOakLog |
+| 113 | <a id="item-113"></a>Dark Oak Planks | 64 | — | DarkOakPlanks |
+| 284 | <a id="item-284"></a>Dark Oak Pressure Plate | 64 | — | DarkOakPressurePlate |
+| 289 | <a id="item-289"></a>Dark Oak Shelf | 64 | — | DarkOakShelf |
+| 288 | <a id="item-288"></a>Dark Oak Sign | 64 | — | DarkOakSign |
+| 277 | <a id="item-277"></a>Dark Oak Slab | 64 | — | DarkOakSlab |
+| 276 | <a id="item-276"></a>Dark Oak Stairs | 64 | — | DarkOakStairs |
+| 282 | <a id="item-282"></a>Dark Oak Stripped Log | 64 | — | DarkOakStrippedLog |
+| 285 | <a id="item-285"></a>Dark Oak Table | 64 | — | DarkOakTable |
+| 280 | <a id="item-280"></a>Dark Oak Trapdoor | 64 | — | DarkOakTrapdoor |
+| 358 | <a id="item-358"></a>Daylight Sensor | 64 | — | DaylightSensor |
+| 128 | <a id="item-128"></a>Dead Bush | 64 | — | DeadBush |
+| 135 | <a id="item-135"></a>Deepslate | 64 | — | Deepslate |
+| 328 | <a id="item-328"></a>Deepslate Bricks | 64 | — | DeepslateBricks |
+| 136 | <a id="item-136"></a>Deepslate Coal Ore | 64 | — | DeepslateCoalOre |
+| 138 | <a id="item-138"></a>Deepslate Copper Ore | 64 | — | DeepslateCopperOre |
+| 140 | <a id="item-140"></a>Deepslate Diamond Ore | 64 | — | DeepslateDiamondOre |
+| 139 | <a id="item-139"></a>Deepslate Gold Ore | 64 | — | DeepslateGoldOre |
+| 137 | <a id="item-137"></a>Deepslate Iron Ore | 64 | — | DeepslateIronOre |
+| 312 | <a id="item-312"></a>Deepslate Slab | 64 | — | DeepslateSlab |
+| 311 | <a id="item-311"></a>Deepslate Stairs | 64 | — | DeepslateStairs |
+| 313 | <a id="item-313"></a>Deepslate Wall | 64 | — | DeepslateWall |
+| 55 | <a id="item-55"></a>Diamond | 64 | — | Air |
+| 77 | <a id="item-77"></a>Diamond Axe | 1 | 1561 | Air |
+| 96 | <a id="item-96"></a>Diamond Block | 64 | — | DiamondBlock |
+| 163 | <a id="item-163"></a>Diamond Boots | 1 | 429 | Air |
+| 161 | <a id="item-161"></a>Diamond Chestplate | 1 | 528 | Air |
+| 160 | <a id="item-160"></a>Diamond Helmet | 1 | 363 | Air |
+| 189 | <a id="item-189"></a>Diamond Hoe | 1 | 1561 | Air |
+| 162 | <a id="item-162"></a>Diamond Leggings | 1 | 495 | Air |
+| 12 | <a id="item-12"></a>Diamond Ore | 64 | — | DiamondOre |
+| 76 | <a id="item-76"></a>Diamond Pickaxe | 1 | 1561 | Air |
+| 78 | <a id="item-78"></a>Diamond Shovel | 1 | 1561 | Air |
+| 83 | <a id="item-83"></a>Diamond Sword | 1 | 1561 | Air |
+| 62 | <a id="item-62"></a>Diorite | 64 | — | Diorite |
+| 2 | <a id="item-2"></a>Dirt | 64 | — | Dirt |
+| 345 | <a id="item-345"></a>Dirt Path | 64 | — | DirtPath |
 
-- [Crafting Guide](Crafting)
-- [Smelting & Fuel](Smelting)
-- [Tools & Equipment](Tools-and-Equipment)
+## E
 
-← [Village Requests and Projects](Village-Requests-and-Projects) • [Wiki Home](Home) • [Crafting](Crafting) →
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 363 | <a id="item-363"></a>Echo Lantern | 1 | 64 | Air |
+| 195 | <a id="item-195"></a>Egg | 64 | — | Air |
+| 171 | <a id="item-171"></a>Empty Map | 1 | — | Air |
 
+## F
 
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 198 | <a id="item-198"></a>Feather | 64 | — | Air |
+| 127 | <a id="item-127"></a>Fern | 64 | — | Fern |
+| 172 | <a id="item-172"></a>Filled Map | 1 | — | Air |
+| 343 | <a id="item-343"></a>Flower Pot | 64 | — | FlowerPot |
+| 47 | <a id="item-47"></a>Furnace | 64 | — | Furnace |
 
-## Sources and scope
+## G
 
-[src/Definitions.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Definitions.cpp) · [src/Survival.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Survival.cpp) · [src/Farming.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Farming.cpp) · [src/Equipment.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Equipment.cpp) · [src/Player.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Player.cpp).
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 38 | <a id="item-38"></a>Glass | 64 | — | Glass |
+| 331 | <a id="item-331"></a>Glass Pane | 64 | — | GlassPane |
+| 74 | <a id="item-74"></a>Gold Axe | 1 | 33 | Air |
+| 94 | <a id="item-94"></a>Gold Block | 64 | — | GoldBlock |
+| 155 | <a id="item-155"></a>Gold Boots | 1 | 91 | Air |
+| 153 | <a id="item-153"></a>Gold Chestplate | 1 | 112 | Air |
+| 152 | <a id="item-152"></a>Gold Helmet | 1 | 77 | Air |
+| 188 | <a id="item-188"></a>Gold Hoe | 1 | 33 | Air |
+| 54 | <a id="item-54"></a>Gold Ingot | 64 | — | Air |
+| 154 | <a id="item-154"></a>Gold Leggings | 1 | 105 | Air |
+| 10 | <a id="item-10"></a>Gold Ore | 64 | — | GoldOre |
+| 73 | <a id="item-73"></a>Gold Pickaxe | 1 | 33 | Air |
+| 75 | <a id="item-75"></a>Gold Shovel | 1 | 33 | Air |
+| 82 | <a id="item-82"></a>Gold Sword | 1 | 33 | Air |
+| 61 | <a id="item-61"></a>Granite | 64 | — | Granite |
+| 1 | <a id="item-1"></a>Grass | 64 | — | Grass |
+| 39 | <a id="item-39"></a>Gravel | 64 | — | Gravel |
 
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.
+## H
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 97 | <a id="item-97"></a>Hay Bale | 64 | — | HayBale |
+| 355 | <a id="item-355"></a>Hopper | 64 | — | Hopper |
+
+## I
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 66 | <a id="item-66"></a>Ice | 64 | — | Ice |
+| 22 | <a id="item-22"></a>Iron Axe | 1 | 251 | Air |
+| 93 | <a id="item-93"></a>Iron Block | 64 | — | IronBlock |
+| 159 | <a id="item-159"></a>Iron Boots | 1 | 195 | Air |
+| 157 | <a id="item-157"></a>Iron Chestplate | 1 | 240 | Air |
+| 156 | <a id="item-156"></a>Iron Helmet | 1 | 165 | Air |
+| 187 | <a id="item-187"></a>Iron Hoe | 1 | 251 | Air |
+| 53 | <a id="item-53"></a>Iron Ingot | 64 | — | Air |
+| 158 | <a id="item-158"></a>Iron Leggings | 1 | 225 | Air |
+| 9 | <a id="item-9"></a>Iron Ore | 64 | — | IronOre |
+| 19 | <a id="item-19"></a>Iron Pickaxe | 1 | 251 | Air |
+| 25 | <a id="item-25"></a>Iron Shovel | 1 | 251 | Air |
+| 81 | <a id="item-81"></a>Iron Sword | 1 | 251 | Air |
+| 342 | <a id="item-342"></a>Item Frame | 64 | — | ItemFrame |
+
+## J
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 259 | <a id="item-259"></a>Jungle Bench | 64 | — | JungleBench |
+| 168 | <a id="item-168"></a>Jungle Boat | 1 | — | Air |
+| 255 | <a id="item-255"></a>Jungle Button | 64 | — | JungleButton |
+| 258 | <a id="item-258"></a>Jungle Chair | 64 | — | JungleChair |
+| 253 | <a id="item-253"></a>Jungle Door | 64 | — | JungleDoor |
+| 250 | <a id="item-250"></a>Jungle Fence | 64 | — | JungleFence |
+| 251 | <a id="item-251"></a>Jungle Fence Gate | 64 | — | JungleFenceGate |
+| 108 | <a id="item-108"></a>Jungle Leaves | 64 | — | JungleLeaves |
+| 106 | <a id="item-106"></a>Jungle Log | 64 | — | JungleLog |
+| 107 | <a id="item-107"></a>Jungle Planks | 64 | — | JunglePlanks |
+| 256 | <a id="item-256"></a>Jungle Pressure Plate | 64 | — | JunglePressurePlate |
+| 261 | <a id="item-261"></a>Jungle Shelf | 64 | — | JungleShelf |
+| 260 | <a id="item-260"></a>Jungle Sign | 64 | — | JungleSign |
+| 249 | <a id="item-249"></a>Jungle Slab | 64 | — | JungleSlab |
+| 248 | <a id="item-248"></a>Jungle Stairs | 64 | — | JungleStairs |
+| 254 | <a id="item-254"></a>Jungle Stripped Log | 64 | — | JungleStrippedLog |
+| 257 | <a id="item-257"></a>Jungle Table | 64 | — | JungleTable |
+| 252 | <a id="item-252"></a>Jungle Trapdoor | 64 | — | JungleTrapdoor |
+
+## L
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 71 | <a id="item-71"></a>Ladder | 64 | — | LadderNorth |
+| 335 | <a id="item-335"></a>Lantern | 64 | — | Lantern |
+| 142 | <a id="item-142"></a>Lava | 64 | — | Lava |
+| 58 | <a id="item-58"></a>Leather | 64 | — | Air |
+| 151 | <a id="item-151"></a>Leather Boots | 1 | 65 | Air |
+| 149 | <a id="item-149"></a>Leather Chestplate | 1 | 80 | Air |
+| 148 | <a id="item-148"></a>Leather Helmet | 1 | 55 | Air |
+| 150 | <a id="item-150"></a>Leather Leggings | 1 | 75 | Air |
+| 6 | <a id="item-6"></a>Leaves | 64 | — | Leaves |
+| 349 | <a id="item-349"></a>Lever | 64 | — | Lever |
+| 102 | <a id="item-102"></a>Lightning Rod | 64 | — | LightningRod |
+| 129 | <a id="item-129"></a>Lily Pad | 64 | — | LilyPad |
+| 5 | <a id="item-5"></a>Log | 64 | — | Log |
+
+## M
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 182 | <a id="item-182"></a>Melon | 64 | — | Melon |
+| 181 | <a id="item-181"></a>Melon Seeds | 64 | — | Air |
+| 183 | <a id="item-183"></a>Melon Slice | 64 | — | Air |
+| 194 | <a id="item-194"></a>Milk Bucket | 1 | — | Air |
+| 64 | <a id="item-64"></a>Mossy Cobblestone | 64 | — | MossyCobblestone |
+| 300 | <a id="item-300"></a>Mossy Cobblestone Slab | 64 | — | MossyCobblestoneSlab |
+| 299 | <a id="item-299"></a>Mossy Cobblestone Stairs | 64 | — | MossyCobblestoneStairs |
+| 301 | <a id="item-301"></a>Mossy Cobblestone Wall | 64 | — | MossyCobblestoneWall |
+| 65 | <a id="item-65"></a>Mossy Stone Bricks | 64 | — | MossyStoneBricks |
+| 303 | <a id="item-303"></a>Mossy Stone Bricks Slab | 64 | — | MossyStoneBricksSlab |
+| 302 | <a id="item-302"></a>Mossy Stone Bricks Stairs | 64 | — | MossyStoneBricksStairs |
+| 304 | <a id="item-304"></a>Mossy Stone Bricks Wall | 64 | — | MossyStoneBricksWall |
+| 67 | <a id="item-67"></a>Mud | 64 | — | Mud |
+| 132 | <a id="item-132"></a>Mushroom Stem | 64 | — | MushroomStem |
+| 202 | <a id="item-202"></a>Mushroom Stew | 1 | — | Air |
+| 116 | <a id="item-116"></a>Mycelium | 64 | — | Mycelium |
+
+## N
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 353 | <a id="item-353"></a>NOT Gate | 64 | — | NotGate |
+
+## O
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 217 | <a id="item-217"></a>Oak Bench | 64 | — | OakBench |
+| 165 | <a id="item-165"></a>Oak Boat | 1 | — | Air |
+| 213 | <a id="item-213"></a>Oak Button | 64 | — | OakButton |
+| 216 | <a id="item-216"></a>Oak Chair | 64 | — | OakChair |
+| 211 | <a id="item-211"></a>Oak Door | 64 | — | OakDoor |
+| 208 | <a id="item-208"></a>Oak Fence | 64 | — | OakFence |
+| 209 | <a id="item-209"></a>Oak Fence Gate | 64 | — | OakFenceGate |
+| 214 | <a id="item-214"></a>Oak Pressure Plate | 64 | — | OakPressurePlate |
+| 219 | <a id="item-219"></a>Oak Shelf | 64 | — | OakShelf |
+| 218 | <a id="item-218"></a>Oak Sign | 64 | — | OakSign |
+| 207 | <a id="item-207"></a>Oak Slab | 64 | — | OakSlab |
+| 206 | <a id="item-206"></a>Oak Stairs | 64 | — | OakStairs |
+| 212 | <a id="item-212"></a>Oak Stripped Log | 64 | — | OakStrippedLog |
+| 215 | <a id="item-215"></a>Oak Table | 64 | — | OakTable |
+| 210 | <a id="item-210"></a>Oak Trapdoor | 64 | — | OakTrapdoor |
+| 359 | <a id="item-359"></a>Observer | 64 | — | Observer |
+| 352 | <a id="item-352"></a>OR Gate | 64 | — | OrGate |
+
+## P
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 118 | <a id="item-118"></a>Packed Ice | 64 | — | PackedIce |
+| 341 | <a id="item-341"></a>Painting | 64 | — | Painting |
+| 84 | <a id="item-84"></a>Paper | 64 | — | Air |
+| 356 | <a id="item-356"></a>Piston | 64 | — | Piston |
+| 13 | <a id="item-13"></a>Planks | 64 | — | Planks |
+| 115 | <a id="item-115"></a>Podzol | 64 | — | Podzol |
+| 101 | <a id="item-101"></a>Polished Andesite | 64 | — | PolishedAndesite |
+| 321 | <a id="item-321"></a>Polished Andesite Slab | 64 | — | PolishedAndesiteSlab |
+| 320 | <a id="item-320"></a>Polished Andesite Stairs | 64 | — | PolishedAndesiteStairs |
+| 322 | <a id="item-322"></a>Polished Andesite Wall | 64 | — | PolishedAndesiteWall |
+| 327 | <a id="item-327"></a>Polished Deepslate | 64 | — | PolishedDeepslate |
+| 100 | <a id="item-100"></a>Polished Diorite | 64 | — | PolishedDiorite |
+| 318 | <a id="item-318"></a>Polished Diorite Slab | 64 | — | PolishedDioriteSlab |
+| 317 | <a id="item-317"></a>Polished Diorite Stairs | 64 | — | PolishedDioriteStairs |
+| 319 | <a id="item-319"></a>Polished Diorite Wall | 64 | — | PolishedDioriteWall |
+| 99 | <a id="item-99"></a>Polished Granite | 64 | — | PolishedGranite |
+| 315 | <a id="item-315"></a>Polished Granite Slab | 64 | — | PolishedGraniteSlab |
+| 314 | <a id="item-314"></a>Polished Granite Stairs | 64 | — | PolishedGraniteStairs |
+| 316 | <a id="item-316"></a>Polished Granite Wall | 64 | — | PolishedGraniteWall |
+| 175 | <a id="item-175"></a>Potato | 64 | — | Air |
+| 348 | <a id="item-348"></a>Power Wire | 64 | — | PowerWire |
+| 354 | <a id="item-354"></a>Powered Lamp | 64 | — | PowerLamp |
+| 180 | <a id="item-180"></a>Pumpkin | 64 | — | Pumpkin |
+| 203 | <a id="item-203"></a>Pumpkin Pie | 64 | — | Air |
+| 179 | <a id="item-179"></a>Pumpkin Seeds | 64 | — | Air |
+
+## R
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 30 | <a id="item-30"></a>Raw Beef | 64 | — | Air |
+| 196 | <a id="item-196"></a>Raw Chicken | 64 | — | Air |
+| 29 | <a id="item-29"></a>Raw Meat | 64 | — | Air |
+| 59 | <a id="item-59"></a>Raw Mutton | 64 | — | Air |
+| 31 | <a id="item-31"></a>Raw Pork | 64 | — | Air |
+| 69 | <a id="item-69"></a>Red Flower | 64 | — | RedFlower |
+| 130 | <a id="item-130"></a>Red Mushroom | 64 | — | RedMushroom |
+| 133 | <a id="item-133"></a>Red Mushroom Block | 64 | — | RedMushroomBlock |
+| 350 | <a id="item-350"></a>Repeater | 64 | — | Repeater |
+| 365 | <a id="item-365"></a>Resonant Core | 16 | — | Air |
+| 330 | <a id="item-330"></a>Roof Shingles | 64 | — | RoofShingles |
+| 332 | <a id="item-332"></a>Rose Glass Pane | 64 | — | RoseGlassPane |
+
+## S
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 4 | <a id="item-4"></a>Sand | 64 | — | Sand |
+| 98 | <a id="item-98"></a>Sandstone | 64 | — | Sandstone |
+| 309 | <a id="item-309"></a>Sandstone Slab | 64 | — | SandstoneSlab |
+| 308 | <a id="item-308"></a>Sandstone Stairs | 64 | — | SandstoneStairs |
+| 310 | <a id="item-310"></a>Sandstone Wall | 64 | — | SandstoneWall |
+| 347 | <a id="item-347"></a>Scaffold | 64 | — | Scaffold |
+| 26 | <a id="item-26"></a>Seeds | 64 | — | Air |
+| 192 | <a id="item-192"></a>Shears | 1 | 238 | Air |
+| 164 | <a id="item-164"></a>Shield | 1 | 336 | Air |
+| 334 | <a id="item-334"></a>Smoked Glass Pane | 64 | — | SmokedGlassPane |
+| 325 | <a id="item-325"></a>Smooth Sandstone | 64 | — | SmoothSandstone |
+| 324 | <a id="item-324"></a>Smooth Stone | 64 | — | SmoothStone |
+| 41 | <a id="item-41"></a>Snow | 64 | — | Snow |
+| 42 | <a id="item-42"></a>Snow Block | 64 | — | SnowBlock |
+| 88 | <a id="item-88"></a>Snowball | 64 | — | Air |
+| 245 | <a id="item-245"></a>Spruce Bench | 64 | — | SpruceBench |
+| 167 | <a id="item-167"></a>Spruce Boat | 1 | — | Air |
+| 241 | <a id="item-241"></a>Spruce Button | 64 | — | SpruceButton |
+| 244 | <a id="item-244"></a>Spruce Chair | 64 | — | SpruceChair |
+| 239 | <a id="item-239"></a>Spruce Door | 64 | — | SpruceDoor |
+| 236 | <a id="item-236"></a>Spruce Fence | 64 | — | SpruceFence |
+| 237 | <a id="item-237"></a>Spruce Fence Gate | 64 | — | SpruceFenceGate |
+| 105 | <a id="item-105"></a>Spruce Leaves | 64 | — | SpruceLeaves |
+| 103 | <a id="item-103"></a>Spruce Log | 64 | — | SpruceLog |
+| 104 | <a id="item-104"></a>Spruce Planks | 64 | — | SprucePlanks |
+| 242 | <a id="item-242"></a>Spruce Pressure Plate | 64 | — | SprucePressurePlate |
+| 247 | <a id="item-247"></a>Spruce Shelf | 64 | — | SpruceShelf |
+| 246 | <a id="item-246"></a>Spruce Sign | 64 | — | SpruceSign |
+| 235 | <a id="item-235"></a>Spruce Slab | 64 | — | SpruceSlab |
+| 234 | <a id="item-234"></a>Spruce Stairs | 64 | — | SpruceStairs |
+| 240 | <a id="item-240"></a>Spruce Stripped Log | 64 | — | SpruceStrippedLog |
+| 243 | <a id="item-243"></a>Spruce Table | 64 | — | SpruceTable |
+| 238 | <a id="item-238"></a>Spruce Trapdoor | 64 | — | SpruceTrapdoor |
+| 14 | <a id="item-14"></a>Stick | 64 | — | Air |
+| 357 | <a id="item-357"></a>Sticky Piston | 64 | — | StickyPiston |
+| 3 | <a id="item-3"></a>Stone | 64 | — | Stone |
+| 21 | <a id="item-21"></a>Stone Axe | 1 | 132 | Air |
+| 36 | <a id="item-36"></a>Stone Bricks | 64 | — | StoneBricks |
+| 297 | <a id="item-297"></a>Stone Bricks Slab | 64 | — | StoneBricksSlab |
+| 296 | <a id="item-296"></a>Stone Bricks Stairs | 64 | — | StoneBricksStairs |
+| 298 | <a id="item-298"></a>Stone Bricks Wall | 64 | — | StoneBricksWall |
+| 294 | <a id="item-294"></a>Stone Cut Slab | 64 | — | StoneCutSlab |
+| 186 | <a id="item-186"></a>Stone Hoe | 1 | 132 | Air |
+| 346 | <a id="item-346"></a>Stone Paving | 64 | — | StonePaving |
+| 18 | <a id="item-18"></a>Stone Pickaxe | 1 | 132 | Air |
+| 24 | <a id="item-24"></a>Stone Shovel | 1 | 132 | Air |
+| 51 | <a id="item-51"></a>Stone Slab | 64 | — | StoneSlab |
+| 293 | <a id="item-293"></a>Stone Stairs | 64 | — | StoneStairs |
+| 80 | <a id="item-80"></a>Stone Sword | 1 | 132 | Air |
+| 295 | <a id="item-295"></a>Stone Wall | 64 | — | StoneWall |
+| 200 | <a id="item-200"></a>Sugar | 64 | — | Air |
+| 90 | <a id="item-90"></a>Sugar Cane | 64 | — | SugarCane |
+| 362 | <a id="item-362"></a>Surveyor Compass | 1 | 96 | Air |
+| 145 | <a id="item-145"></a>Surveyor Token | 16 | — | Air |
+| 184 | <a id="item-184"></a>Sweet Berries | 64 | — | Air |
+
+## T
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 68 | <a id="item-68"></a>Tall Grass | 64 | — | TallGrass |
+| 120 | <a id="item-120"></a>Terracotta | 64 | — | Terracotta |
+| 125 | <a id="item-125"></a>Terracotta Brown | 64 | — | TerracottaBrown |
+| 122 | <a id="item-122"></a>Terracotta Orange | 64 | — | TerracottaOrange |
+| 121 | <a id="item-121"></a>Terracotta Red | 64 | — | TerracottaRed |
+| 124 | <a id="item-124"></a>Terracotta White | 64 | — | TerracottaWhite |
+| 123 | <a id="item-123"></a>Terracotta Yellow | 64 | — | TerracottaYellow |
+| 16 | <a id="item-16"></a>Torch | 64 | — | Torch |
+
+## V
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 205 | <a id="item-205"></a>Vegetable Stew | 1 | — | Air |
+| 91 | <a id="item-91"></a>Vine | 64 | — | VineNorth |
+
+## W
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 7 | <a id="item-7"></a>Water | 64 | — | Water |
+| 27 | <a id="item-27"></a>Wheat | 64 | — | Air |
+| 20 | <a id="item-20"></a>Wood Axe | 1 | 60 | Air |
+| 185 | <a id="item-185"></a>Wood Hoe | 1 | 60 | Air |
+| 17 | <a id="item-17"></a>Wood Pickaxe | 1 | 60 | Air |
+| 23 | <a id="item-23"></a>Wood Shovel | 1 | 60 | Air |
+| 79 | <a id="item-79"></a>Wood Sword | 1 | 60 | Air |
+| 49 | <a id="item-49"></a>Wooden Door | 64 | — | WoodenDoor |
+| 50 | <a id="item-50"></a>Wooden Slab | 64 | — | WoodenSlab |
+| 32 | <a id="item-32"></a>Wool | 64 | — | Air |
+
+## Y
+
+| ID | Item | Stack | Durability | Places base type |
+|---|---|---|---|---|
+| 70 | <a id="item-70"></a>Yellow Flower | 64 | — | YellowFlower |
+
+## Related pages
+
+[Block Reference](Block-Reference) · [Crafting](Crafting) · [Tools and Equipment](Tools-and-Equipment)
+
+## Sources
+
+[src/Definitions.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Definitions.cpp) · [include/Survival.h](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/include/Survival.h) · [src/Equipment.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Equipment.cpp)

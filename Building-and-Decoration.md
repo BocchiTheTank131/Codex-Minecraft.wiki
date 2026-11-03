@@ -40,10 +40,6 @@ When holding stairs, slabs, doors, or furniture, the engine renders a translucen
 
 ← [Tools and Equipment](Tools-and-Equipment) • [Wiki Home](Home) • [Logic and Automation](Logic-and-Automation) →
 
-
-
 ## Sources and scope
 
 [src/Building.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Building.cpp) · [src/GameBuilding.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/GameBuilding.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

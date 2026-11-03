@@ -14,79 +14,95 @@ Voxel Frontier features **35 distinct biomes**, synthesized from temperature and
 
 All 35 registry entries are listed below. Descriptive groups are reading aids, not exclusive temperature bands. Spacing is a world-space tree-candidate denominator, not a probability; decoration settings are generation parameters, not guaranteed ground coverage. Dry/frozen flags are biome metadata; local climate and altitude also affect weather.
 
-| ID | Biome Name | Descriptive group | Surface Block | Soil Block | Tree Style | Spacing | Decoration setting | Dry | Frozen | Hostiles |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 0 | **PLAINS** | Temperate | Grass | Dirt | Oak | 211 | 18% | No | No | Yes |
-| 1 | **FOREST** | Temperate | Grass | Dirt | Oak | 43 | 17% | No | No | Yes |
-| 2 | **DESERT** | Hot | Sand | Sandstone | None | 0 | 5% | Yes | No | Yes |
-| 3 | **MOUNTAINS** | Temperate | Stone | Stone | Spruce | 191 | 5% | No | No | Yes |
-| 4 | **SNOWY PLAINS** | Frozen | Snow Block | Dirt | None | 0 | 2% | No | Yes | Yes |
-| 5 | **MEADOW** | Temperate | Grass | Dirt | Oak | 307 | 38% | No | No | Yes |
-| 6 | **SNOWY SLOPES** | Frozen | Snow Block | Stone | Spruce | 251 | 0% | No | Yes | Yes |
-| 7 | **STONY PEAKS** | Temperate | Stone | Stone | None | 0 | 0% | No | No | Yes |
-| 8 | **SNOWY PEAKS** | Frozen | Snow Block | Stone | None | 0 | 0% | No | Yes | Yes |
-| 9 | **BIRCH FOREST** | Temperate | Grass | Dirt | Birch | 41 | 18% | No | No | Yes |
-| 10 | **BEACH** | Aquatic/Special | Sand | Sand | None | 0 | 0% | No | No | Yes |
-| 11 | **OCEAN** | Aquatic/Special | Sand | Gravel | None | 0 | 0% | No | No | Yes |
-| 12 | **ICE SPIKES** | Frozen | Snow Block | Dirt | None | 0 | 0% | No | Yes | Yes |
-| 13 | **SNOWY TAIGA** | Frozen | Snow Block | Dirt | Spruce | 37 | 4% | No | Yes | Yes |
-| 14 | **FROZEN OCEAN** | Frozen | Gravel | Stone | None | 0 | 0% | No | Yes | Yes |
-| 15 | **FROZEN RIVER** | Frozen | Gravel | Clay | None | 0 | 0% | No | Yes | Yes |
-| 16 | **SNOWY BEACH** | Frozen | Snow Block | Sand | None | 0 | 0% | No | Yes | Yes |
-| 17 | **TAIGA** | Cold | Grass | Dirt | Spruce | 37 | 27% | No | No | Yes |
-| 18 | **OLD GROWTH TAIGA** | Cold | Podzol | Dirt | Giant Spruce | 83 | 32% | No | No | Yes |
-| 19 | **COLD OCEAN** | Cold | Gravel | Stone | None | 0 | 0% | No | No | Yes |
-| 20 | **STONY SHORE** | Cold | Stone | Gravel | None | 0 | 0% | No | No | Yes |
-| 21 | **DARK FOREST** | Temperate | Grass | Dirt | Dark Oak | 53 | 24% | No | No | Yes |
-| 22 | **FLOWER FOREST** | Temperate | Grass | Dirt | Oak | 73 | 55% | No | No | Yes |
-| 23 | **WINDSWEPT HILLS** | Temperate | Coarse Dirt | Stone | Oak | 223 | 7% | No | No | Yes |
-| 24 | **JUNGLE** | Warm | Grass | Dirt | Jungle | 73 | 48% | No | No | Yes |
-| 25 | **SPARSE JUNGLE** | Warm | Grass | Dirt | Jungle | 157 | 26% | No | No | Yes |
-| 26 | **SWAMP** | Warm | Mud | Clay | Oak | 97 | 32% | No | No | Yes |
-| 27 | **SAVANNA** | Hot | Grass | Coarse Dirt | Acacia | 137 | 14% | Yes | No | Yes |
-| 28 | **SAVANNA PLATEAU** | Hot | Coarse Dirt | Dirt | Acacia | 109 | 8% | Yes | No | Yes |
-| 29 | **DESERT HILLS** | Hot | Sand | Sandstone | None | 0 | 3% | Yes | No | Yes |
-| 30 | **BADLANDS** | Hot | Terracotta Orange | Terracotta | None | 0 | 4% | Yes | No | Yes |
-| 31 | **WOODED BADLANDS** | Hot | Coarse Dirt | Terracotta | Oak | 127 | 5% | Yes | No | Yes |
-| 32 | **MUSHROOM FIELDS** | Aquatic/Special | Mycelium | Dirt | Giant Mushroom | 67 | 30% | No | No | No |
-| 33 | **WARM OCEAN** | Aquatic/Special | Sand | Sandstone | None | 0 | 0% | No | No | Yes |
-| 34 | **RIVER** | Aquatic/Special | Clay | Gravel | None | 0 | 0% | No | No | Yes |
+### Surface and vegetation
 
-## Descriptive group Breakdowns
+| ID / biome | Surface | Soil | Trees / spacing | Decoration |
+|---|---|---|---|---|
+|  0 / **PLAINS** | Grass | Dirt | Oak / 211 | 18% |
+|  1 / **FOREST** | Grass | Dirt | Oak / 43 | 17% |
+|  2 / **DESERT** | Sand | Sandstone | None / 0 | 5% |
+|  3 / **MOUNTAINS** | Stone | Stone | Spruce / 191 | 5% |
+|  4 / **SNOWY PLAINS** | Snow Block | Dirt | None / 0 | 2% |
+|  5 / **MEADOW** | Grass | Dirt | Oak / 307 | 38% |
+|  6 / **SNOWY SLOPES** | Snow Block | Stone | Spruce / 251 | 0% |
+|  7 / **STONY PEAKS** | Stone | Stone | None / 0 | 0% |
+|  8 / **SNOWY PEAKS** | Snow Block | Stone | None / 0 | 0% |
+|  9 / **BIRCH FOREST** | Grass | Dirt | Birch / 41 | 18% |
+|  10 / **BEACH** | Sand | Sand | None / 0 | 0% |
+|  11 / **OCEAN** | Sand | Gravel | None / 0 | 0% |
+|  12 / **ICE SPIKES** | Snow Block | Dirt | None / 0 | 0% |
+|  13 / **SNOWY TAIGA** | Snow Block | Dirt | Spruce / 37 | 4% |
+|  14 / **FROZEN OCEAN** | Gravel | Stone | None / 0 | 0% |
+|  15 / **FROZEN RIVER** | Gravel | Clay | None / 0 | 0% |
+|  16 / **SNOWY BEACH** | Snow Block | Sand | None / 0 | 0% |
+|  17 / **TAIGA** | Grass | Dirt | Spruce / 37 | 27% |
+|  18 / **OLD GROWTH TAIGA** | Podzol | Dirt | Giant Spruce / 83 | 32% |
+|  19 / **COLD OCEAN** | Gravel | Stone | None / 0 | 0% |
+|  20 / **STONY SHORE** | Stone | Gravel | None / 0 | 0% |
+|  21 / **DARK FOREST** | Grass | Dirt | Dark Oak / 53 | 24% |
+|  22 / **FLOWER FOREST** | Grass | Dirt | Oak / 73 | 55% |
+|  23 / **WINDSWEPT HILLS** | Coarse Dirt | Stone | Oak / 223 | 7% |
+|  24 / **JUNGLE** | Grass | Dirt | Jungle / 73 | 48% |
+|  25 / **SPARSE JUNGLE** | Grass | Dirt | Jungle / 157 | 26% |
+|  26 / **SWAMP** | Mud | Clay | Oak / 97 | 32% |
+|  27 / **SAVANNA** | Grass | Coarse Dirt | Acacia / 137 | 14% |
+|  28 / **SAVANNA PLATEAU** | Coarse Dirt | Dirt | Acacia / 109 | 8% |
+|  29 / **DESERT HILLS** | Sand | Sandstone | None / 0 | 3% |
+|  30 / **BADLANDS** | Terracotta Orange | Terracotta | None / 0 | 4% |
+|  31 / **WOODED BADLANDS** | Coarse Dirt | Terracotta | Oak / 127 | 5% |
+|  32 / **MUSHROOM FIELDS** | Mycelium | Dirt | Giant Mushroom / 67 | 30% |
+|  33 / **WARM OCEAN** | Sand | Sandstone | None / 0 | 0% |
+|  34 / **RIVER** | Clay | Gravel | None / 0 | 0% |
 
-### 1. Frozen Zone
-* **Snowy Plains**: Flat plains blanketed in snow layers with sparse vegetation. Water freezes into Ice.
-* **Ice Spikes**: Dramatic Packed Ice spires ascending up to 30 blocks above the tundra.
-* **Snowy Taiga**: Dense spruce woodland covered in snow layers; home to passive sheep and rabbits.
-* **Frozen Ocean & River**: Ocean and river surfaces capped with thick Ice sheets and floating icebergs.
-* **Snowy Beach & Slopes**: Sloping snow-covered gravel coastlines and sub-alpine mountain skirts.
+### Climate and spawning flags
 
-### 2. Cold Zone
-* **Taiga**: Evergreen Spruce forests with Ferns, Sweet Berry bushes, and rocky boulders.
-* **Old Growth Taiga**: Giant 2x2 Spruce trees with thick Podzol forest floors.
-* **Cold Ocean**: Deep dark waters with gravel ocean beds.
-* **Stony Shore**: Rugged, cliffside coasts where stone directly abuts the ocean.
+These are registry flags, not exhaustive rules for every weather or encounter source.
 
-### 3. Temperate Zone
-* **Plains**: Expansive grasslands ideal for settlement; primary site for village generation.
-* **Forest & Birch Forest**: Traditional Oak and Birch woodlands providing abundant timber.
-* **Dark Forest**: High-density Dark Oak canopies blocking sunlight, with giant red/brown mushrooms.
-* **Flower Forest**: Vibrantly decorated landscapes featuring high densities of wild flowers.
-* **Meadow**: Mountain meadows decorated with dandelions, wild roses, and lone oak trees.
-* **Mountains & Windswept Hills**: Rugged stone peaks and cliff overhangs exposing iron and coal veins.
+| ID / biome | Dry | Frozen | Natural hostiles |
+|---|---|---|---|
+|  0 / **PLAINS** | No | No | Yes  |
+|  1 / **FOREST** | No | No | Yes  |
+|  2 / **DESERT** | Yes | No | Yes  |
+|  3 / **MOUNTAINS** | No | No | Yes  |
+|  4 / **SNOWY PLAINS** | No | Yes | Yes  |
+|  5 / **MEADOW** | No | No | Yes  |
+|  6 / **SNOWY SLOPES** | No | Yes | Yes  |
+|  7 / **STONY PEAKS** | No | No | Yes  |
+|  8 / **SNOWY PEAKS** | No | Yes | Yes  |
+|  9 / **BIRCH FOREST** | No | No | Yes  |
+|  10 / **BEACH** | No | No | Yes  |
+|  11 / **OCEAN** | No | No | Yes  |
+|  12 / **ICE SPIKES** | No | Yes | Yes  |
+|  13 / **SNOWY TAIGA** | No | Yes | Yes  |
+|  14 / **FROZEN OCEAN** | No | Yes | Yes  |
+|  15 / **FROZEN RIVER** | No | Yes | Yes  |
+|  16 / **SNOWY BEACH** | No | Yes | Yes  |
+|  17 / **TAIGA** | No | No | Yes  |
+|  18 / **OLD GROWTH TAIGA** | No | No | Yes  |
+|  19 / **COLD OCEAN** | No | No | Yes  |
+|  20 / **STONY SHORE** | No | No | Yes  |
+|  21 / **DARK FOREST** | No | No | Yes  |
+|  22 / **FLOWER FOREST** | No | No | Yes  |
+|  23 / **WINDSWEPT HILLS** | No | No | Yes  |
+|  24 / **JUNGLE** | No | No | Yes  |
+|  25 / **SPARSE JUNGLE** | No | No | Yes  |
+|  26 / **SWAMP** | No | No | Yes  |
+|  27 / **SAVANNA** | Yes | No | Yes  |
+|  28 / **SAVANNA PLATEAU** | Yes | No | Yes  |
+|  29 / **DESERT HILLS** | Yes | No | Yes  |
+|  30 / **BADLANDS** | Yes | No | Yes  |
+|  31 / **WOODED BADLANDS** | Yes | No | Yes  |
+|  32 / **MUSHROOM FIELDS** | No | No | No  |
+|  33 / **WARM OCEAN** | No | No | Yes  |
+|  34 / **RIVER** | No | No | Yes  |
 
-### 4. Warm Zone
-* **Jungle & Sparse Jungle**: Giant Jungle trees with climbable Vines, Cocoa Pods, and Bamboo groves.
-* **Swamp**: Shallow stagnant water pools, Lily Pads, Clay deposits, and dark murky water.
-* **Savanna & Savanna Plateau**: Dry grassland with Acacia umbrella trees; does not receive rain.
+## Exploring biome families
 
-### 5. Hot Zone
-* **Desert & Desert Hills**: Rolling Sand dunes, Sandstone formations, Dead Bushes, and Cacti.
-* **Badlands & Wooded Badlands**: Striated Terracotta canyons in red, orange, yellow, and white bands.
+Snowy plains, slopes, peaks and taiga provide frozen variants; altitude can make a cold mountain rise above warmer surroundings. Forest families use different tree styles, soils and decoration settings. Deserts and badlands emphasize sand/sandstone or terracotta, while jungles add bamboo and vines. Swamps and shores are selected with geography and elevation as well as climate.
 
-### 6. Special & Marine Biomes
-* **Mushroom Fields**: Extremely rare offshore islands with Mycelium turf and giant mushrooms. **Natural hostile billboard mobs cannot spawn here**.
-* **River & Ocean**: Downhill flowing drainage networks and vast oceanic basins.
+Use the registry table for exact surface/soil and dry/frozen flags. Decoration settings are not exact vegetation coverage, and tree spacing is a candidate denominator. Neither implies a fixed probability of villages, ores or animal species. Rabbits and cocoa pods are not registered gameplay content in this build.
+
+Mushroom Fields disable ordinary natural-hostile eligibility in their biome metadata. That is not a promise that no hostile can ever enter, be summoned or be created by a separately scripted encounter.
 
 ## Related Pages
 
@@ -96,10 +112,6 @@ All 35 registry entries are listed below. Descriptive groups are reading aids, n
 
 ← [World Seeds](World-Seeds) • [Wiki Home](Home) • [Climate System](Climate-System) →
 
-
-
 ## Sources and scope
 
 [src/Biome.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Biome.cpp) · [src/WorldGeography.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/WorldGeography.cpp) · [include/GeneratorVersion.h](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/include/GeneratorVersion.h).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

@@ -1,44 +1,31 @@
-# Testing & Validation Harness
+# Testing and validation
 
-> Automated regression tests, Catch2 stability harness, and historical hashes.
+Documentation checks establish reference/link consistency; they do not replace game tests. Historical reports describe their own recorded builds and limitations.
 
-## Regression Harness Architecture
+## Production-linked stability driver
 
-Voxel Frontier maintains an automated stability regression harness located in `tests/stability/`.
+The native driver under `tests/stability/` links matching Release production objects except `main.obj`, plus its own test sources/resources. It is not a Catch2 test framework and not a test of an arbitrary previously packaged executable. Rebuild production after source edits, then rebuild the driver. Full and demo objects must match the selected configuration.
 
-* **Production Object Linking**: The stability test driver links against production Release object files (excluding `main.obj`), testing actual release binaries rather than mocked test code.
-* **Sandboxed Test Profiles**: Tests require an isolated profile set via `VOXEL_FRONTIER_DATA_DIR` containing a `.voxel_test_sandbox` marker file to prevent touching real player saves.
+`BASE` selects the production build, `DEPENDENCIES` its dependency tree and `DEMO` the stateless variant. Check `tests/stability/CMakeLists.txt` and the runner before invoking them; paths and supported phases can vary by version.
 
-## Automated Validation Suites
+## Isolated checks
 
 ```powershell
-# 1. Run broad stability regressions (includes demo and persistent drivers)
-.\tools\run_stability_regressions.ps1 -IncludeDemo
-
-# 2. Run focused v2.20.0 village and living world validation
-python tools/run_village_validation.py --phase focused --output build/agent-village-focused
-python tools/validate_villages_v2200.py --phase functional --output build/agent-functional
+# Inspect the runner first; it creates disposable marked profiles.
+.	ools
+un_stability_regressions.ps1 -IncludeDemo
 ```
 
-## Historical Baselines
+Tests must use an isolated `VOXEL_FRONTIER_DATA_DIR` with `.voxel_test_sandbox`, restoring the old environment value afterward. Never test against the installed game or real saves. Version-specific runners may refuse reused output directories or assume particular driver paths.
 
-The validation suite verifies candidate builds against frozen archives in `tests/fixtures/`:
-* **1,326 Historical Chunk Hashes**: Guarantees that chunk output across Generators V1 through V24 remains identical.
-* **689 Automation Assertions**: Tests logic gate truth tables, piston block pushing, and hopper item routing.
-* **Item Conservation Audits**: Validates that no items are duplicated or lost during inventory transfers, container sorting, or checkpoint reloads.
+Historical evidence includes 1,326 chunk-hash records, 495 exact V23 fixtures per variant and 738 exact V24 fixtures per variant. These are finite sampled checks, not proofs covering every coordinate or generator state. Never regenerate frozen expectations from a candidate to conceal drift.
 
-## Related Pages
+For gameplay edits, start with the affected ownership, inventory, farming, village, automation or checkpoint suite, then broaden verification. For visual edits, use real native captures and inspect them. Report hardware/settings, frame-time distributions and variation for performance changes. This Wiki audit did not build or run gameplay tests.
 
-- [Developer Guide](Developer-Guide)
-- [Building from Source](Building-from-Source)
-- [Performance & Optimization](Performance-and-Optimization)
+## Related pages
 
-← [Asset Pipeline](Asset-Pipeline) • [Wiki Home](Home) • [Performance and Optimization](Performance-and-Optimization) →
+[Building from Source](Building-from-Source) · [Contributing](Contributing) · [Performance and Optimization](Performance-and-Optimization)
 
+## Sources
 
-
-## Sources and scope
-
-[README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.
+[tests/stability/CMakeLists.txt](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/tests/stability/CMakeLists.txt) · [tools/run_stability_regressions.ps1](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/tools/run_stability_regressions.ps1) · [docs/STABILITY_VALIDATION.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/docs/STABILITY_VALIDATION.md)

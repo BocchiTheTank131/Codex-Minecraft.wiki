@@ -11,12 +11,13 @@ Health: [ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ♥ ] (20 HP)
 Hunger: [ 🍗 🍗 🍗 🍗 🍗 🍗 🍗 🍗 🍗 🍗 ] (20 Points) + Hidden Saturation Buffer
 ```
 
-### Damage Types
-* **Physical Combat**: Direct melee hits from hostiles or projectile arrow strikes. Mitigated by worn armor and blocked by shields.
-* **Fall Damage**: Incurred when falling more than 3.0 blocks (`Damage = Fall Distance - 3.0`). Reduced or negated by landing in water.
-* **Drowning**: Remaining submerged depletes air; when air runs out, the drowning damage path applies. Resurface before the air meter empties.
-* **Suffocation**: Being encased inside solid blocks inflicts 1.0 damage per second.
-* **Lava & Fire**: Submersion in lava applies a refreshable 5.0-second burn inflicting 1.0 damage per second. Water immediately extinguishes active burning.
+### Damage rules
+
+- Melee, projectiles and explosions use the physical-defense path. Armor and shields do not apply to every hazard.
+- On an unprotected landing after tracked descent exceeds **3.5 blocks**, fall damage is `(fallDistance - 3.5) * 1.65`. Water/climbing/flight can reset descent tracking; this is not a universal height-to-damage rule across all motion.
+- Lava refreshes a five-second burn dealing one HP per second; water extinguishes it. Cactus contact has its own damage check.
+- The inspected player implementation has **no oxygen meter, drowning tick or inside-block suffocation tick**. Swimming/collision must not be mistaken for those damage systems.
+- Ordinary damage has source-specific immunity windows; Creative, Spectator and respawn protection bypass normal damage. The `/kill` command sets death directly.
 
 ## Hunger & Saturation
 
@@ -64,8 +65,9 @@ Food does not directly restore HP; sufficient hunger enables regeneration.
 ## Sleeping & Respawn Points
 
 * Right-clicking a placed **Bed** at night skips time directly to dawn (second 100 of the 1,200s cycle) and records your personal respawn coordinate.
-* Upon death, the engine searches a 48-block radius around the bed for clear, solid footing. If the bed is destroyed or obstructed, the player respawns at the world origin.
+* Upon death, the engine searches for a valid safe location near the bed. If no valid bed location is found, the player uses a safe origin-area spawn fallback.
 * A **2.0-second spawn protection** prevents immediate combat deaths upon respawn.
+* Inventory and equipment are retained on death. Respawn is not a dropped-inventory recovery mechanic.
 
 ## Related Pages
 
@@ -75,10 +77,6 @@ Food does not directly restore HP; sufficient hunger enables regeneration.
 
 ← [Adventure Journal](Adventure-Journal) • [Wiki Home](Home) • [Farming](Farming) →
 
-
-
 ## Sources and scope
 
 [src/Definitions.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Definitions.cpp) · [src/Survival.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Survival.cpp) · [src/Farming.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Farming.cpp) · [src/Equipment.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Equipment.cpp) · [src/Player.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Player.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

@@ -1,49 +1,32 @@
-# Animal Husbandry
+# Animal husbandry
 
-> Livestock breeding, feeding, shearing, milking, and loot tables.
+Livestock supplies food and materials. Keep animals on loaded, safe terrain and leave room for a young animal before breeding. Resource clocks advance during simulation, not while the game is closed.
 
-## Livestock Overview
+| Animal | Natural health | Accepted breeding food | Death drops |
+|---|---|---|---|
+| Cow | 10 | Wheat | 1–2 Raw Beef and 1 Leather |
+| Pig | 8 | Carrot, Potato or Beetroot | 1–2 Raw Pork |
+| Sheep | 8 | Wheat | 1–2 Raw Mutton, plus 1 Wool if unsheared |
+| Chicken | 4 | Seeds, Beetroot Seeds, Pumpkin Seeds or Melon Seeds | Adult: 1 Raw Chicken and 1 Feather; burning chicken yields Cooked Chicken |
 
-Passive wildlife naturally populates temperate and cold surface biomes. Animals provide essential renewable resources including leather, wool, milk, and high-protein meats.
+Health values describe natural/young-animal initialization; summon/encounter setup can differ. Drop admission is transactional; a full drop/recovery capacity can prevent a kill from completing rather than silently destroy its items.
 
-## Livestock Directory & Drops
+## Breeding and resources
 
-### 1. Cow (10 Health Points)
-* **Spawning**: Plains, Forests, Meadows.
-* **Breeding Food**: **Wheat** (Right-click two adult cows to produce a calf).
-* **Loot Drops**: 1–2 Raw Beef + 1 Leather.
-* **Milking**: Right-click an adult cow with an empty Iron Bucket to obtain a **Milk Bucket**.
+Feed two healthy adults of the same species with the accepted food. They need to be within five blocks and eligible for breeding. Love state lasts 30 seconds, successful breeding gives parents a 300-second cooldown, and young animals mature over 1,200 simulated seconds. Population/clearance limits can reject a baby; these are not unlimited instant breeding machines.
 
-### 2. Pig (8 Health Points)
-* **Spawning**: Plains, Forests, Savanna.
-* **Breeding Food**: **Carrots**, **Potatoes** or **Beetroot**.
-* **Loot Drops**: 1–2 Raw Pork.
+Shears produce **two Wool** from an eligible unsheared adult sheep. The sheep starts a 180-second regrowth clock and must be over Grass to regrow. Feeding a sheared sheep can shorten its remaining wool wait. The game does not implement separate naturally colored wool families here.
 
-### 3. Sheep (8 Health Points)
-* **Spawning**: Plains, Taiga, Mountains, Snowy Slopes. Spawns in natural wool colors (white, black, gray, brown).
-* **Breeding Food**: **Wheat**.
-* **Shearing**: Right-click with craftable **Shears** to shear **1–3 Wool** without harming the sheep. Unsheared sheep regrow wool by grazing on grass blocks.
-* **Loot Drops**: 1–2 Raw Mutton + 1 Wool (only if unsheared).
+An adult cow with its resource clock ready can turn a held Bucket into Milk Bucket; output capacity must be accepted. Adult chickens lay an Egg when ready, then wait 300–599 simulated seconds. A baby is not an immediate milk/egg resource producer.
 
-### 4. Chicken (4 Health Points)
-* **Spawning**: Grassy biomes.
-* **Breeding Food**: **Seeds** (Wheat Seeds, Beetroot Seeds, Pumpkin Seeds, Melon Seeds).
-* **Egg Laying**: Adult chickens naturally lay an **Egg** every 5 to 10 minutes.
-* **Slow Falling**: Chickens flap their wings when descending, taking zero fall damage.
-* **Loot Drops**: 1 Raw Chicken (Cooked Chicken if burning) + 1 Feather (adult chicken).
+## Unpublished v2.20.1 presentation and movement
 
-## Related Pages
+The current candidate adds distinct voxel pigs/cows, young-animal proportions, movement-driven diagonal strides, turning and bounded body-collision/step movement. Loaded terrain is required, and fences/walls/gates are guarded against step jumps. Sheep, chickens, pillagers and the four billboard hostiles do not receive this follow-up's model changes. Diets, breeding, resources and health are retained. These candidate features are not part of the published v2.20.0 binary.
 
-- [Survival Mechanics](Survival-Mechanics)
-- [Farming](Farming)
-- [Mobs Encyclopedia](Mobs)
+## Related pages
 
-← [Farming](Farming) • [Wiki Home](Home) • [Combat](Combat) →
+[Farming](Farming) · [Mobs](Mobs) · [Survival Mechanics](Survival-Mechanics) · [Combat](Combat)
 
+## Sources
 
-
-## Sources and scope
-
-[src/Definitions.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Definitions.cpp) · [src/Survival.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Survival.cpp) · [src/Farming.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Farming.cpp) · [src/Equipment.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Equipment.cpp) · [src/Player.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Player.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.
+[src/Survival.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Survival.cpp)

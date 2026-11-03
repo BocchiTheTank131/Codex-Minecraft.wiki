@@ -13,8 +13,8 @@ The player inventory features **36 storage slots** (including a 9-slot hotbar), 
 
 ### 2. Bulk Container Transfers
 * **Quick Stack**: Automatically deposits items from your inventory into the open chest if matching items already exist in that chest.
-* **Deposit All**: Deposits all inventory items (except hotbar) into the container.
-* **Take All**: Empties container contents into the player inventory.
+* **Deposit All**: Moves eligible items from all unlocked player slots, including unlocked hotbar slots, into available container space.
+* **Take All**: Moves as much as fits into unlocked player slots; excess remains in the container.
 
 ### 3. Hotbar Slot Locks (`Alt + Left-Click`)
 * `Alt + Left-Click` any hotbar slot to place a golden lock icon on it.
@@ -31,10 +31,6 @@ The player inventory features **36 storage slots** (including a 9-slot hotbar), 
 
 ← [Weather](Weather) • [Wiki Home](Home) • [Console Commands](Console-Commands) →
 
-
-
 ## Sources and scope
 
 [src/QualityOfLife.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/QualityOfLife.cpp) · [src/InventoryUI.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/InventoryUI.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

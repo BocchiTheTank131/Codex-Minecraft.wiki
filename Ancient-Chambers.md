@@ -8,7 +8,7 @@ Generator V24 adds Three Bells, Divided Current and Pulse Hall chambers. Explore
 |---|---|---|
 | Three Bells | Use the levers left to right | Finite two-Pillager ambush |
 | Divided Current | Supply both inputs to its AND mechanism | Ten-second trial |
-| Pulse Hall | Activate both plates | Ten-second trial with four telegraphed warnings |
+| Pulse Hall | Walk onto each plate; attunement is remembered | Ten-second trial with four telegraphed warnings |
 
 The warning windows last 1.5 seconds; relevant strikes deal three damage. This is not a musical memory minigame. Read the actual room hints and avoid assuming that only the first plate starts Pulse Hall.
 

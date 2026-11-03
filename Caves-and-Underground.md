@@ -1,49 +1,35 @@
-# Caves & Underground Resources
+# Caves and underground resources
 
-> Subterranean cavern carving, aquifers, deepslate, and ore distribution.
+For V11+ worlds, buildable Y runs from -64 through 319 and sea level is 64. Caves can also open into hills above sea level. Earlier generators use their own 0–255 range and sea level 48.
 
-## The Subterranean World
+![Historical underground capture](https://raw.githubusercontent.com/BocchiTheTank131/Codex-Minecraft/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/docs/images/generator-v23/123456789-cavern.png)
 
-The underground of Voxel Frontier spans from sea level (**Y = 64**) down to the indestructible Bedrock floor (**Y = -64**).
+## Rock, fluids and openings
 
-![Subterranean Cavern Chamber](https://raw.githubusercontent.com/BocchiTheTank131/Codex-Minecraft/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/docs/images/generator-v23/123456789-cavern.png)
+Density fields create chambers, tunnels and pillars. Versioned surface/entrance planning provides selected cave connections; not every hillside guarantees an entrance. Deep rock transitions toward Deepslate and a bedrock floor. Aquifers and underground lakes are separate from a universal rule that every cavity below sea level fills with water. The density generation path places deep lava in eligible columns below -54; later versioned lake/structure rules also affect cavities.
 
-*A vast underground cavern chamber cutting through deepstone and subterranean lakes.*
+## Ore distribution fields
 
-## Geological Strata
+These are the shared TerrainDensity ore curves, **not promised yields**. Terrain occupancy, vein masks, exposure and version-specific placement still apply. A curve extending above the natural terrain ceiling does not create blocks above that ceiling.
 
-* **Upper Stone Layer (Y = 64 to Y = 0)**: Composed of standard Stone, interspersed with large veins of Granite, Diorite, Andesite, Dirt, and Gravel.
-* **Deepslate Transition (Y = 8 to Y = -8)**: Stone gradually gives way to dark, hardened Deepslate. Deepslate has higher hardness (requires pickaxes to mine).
-* **Deepslate Layer (Y = 0 to Y = -64)**: Monolithic Deepslate containing deep ore variants (Deepslate Iron, Gold, Redstone, Diamond).
-* **Bedrock Layer (Y = -60 to Y = -64)**: An indestructible barrier floor preventing players from falling into the void.
+| Ore field | Y minimum / peak / maximum | Curve |
+|---|---|---|
+| Coal | 0 / 96 / 256 | Triangle |
+| Iron, low | -64 / 16 / 72 | Triangle |
+| Iron, high | 80 / 232 / 320 | Triangle |
+| Copper | -16 / 48 / 112 | Triangle |
+| Gold, broad | -64 / -16 / 32 | Triangle |
+| Gold, deep | -64 / -64 / -48 | Uniform |
+| Diamond | -64 / -64 / 16 | Increases with depth |
 
-## Ore Distribution by Depth
+Use [Block Reference](Block-Reference) for hardness, harvest tools and default drops. There is no registered Redstone Ore or Raw Copper item. Mining/drop logic can differ from a furnace's allowed input: a registered smelting conversion does not grant a Silk Touch mechanic.
 
-| Mineral Ore | Primary Elevation Range | Peak Concentration | Mining Harvest Level | Notes |
-|---|---|---|---|---|
-| **Coal Ore** | Y = 0 to Y = 256 | High Mountain Summits | Wood Pickaxe (Tier 1) | Abundant in surface cliffs; reduced in deep layers. |
-| **Copper Ore** | Y = -16 to Y = 112 | Y = 48 (Middle Depths) | Stone Pickaxe (Tier 2) | Drops Raw Copper; used for lightning rods and power wires. |
-| **Iron Ore** | Y = -64 to Y = 256 | Y = 16 and High Peaks | Stone Pickaxe (Tier 2) | Dual distribution: common underground and in high mountains. |
-| **Gold Ore** | Y = -64 to Y = 32 | Y = -16 (Deepslate) | Iron Pickaxe (Tier 3) | Essential for clocks, golden armor, and village barter. |
-| **Diamond Ore**| Y = -64 to Y = 16 | **Y = -58 (Near Bedrock)**| Iron Pickaxe (Tier 3) | Generates with reduced air exposure; highest near bedrock. |
+Bring light, food and a safe exit. Mineshafts, dungeons and ancient ruins have versioned layouts and loot; Generator V24 adds relic chamber progression. Water and lava can flow from supported sources, so opening a wall may change nearby fluid cells.
 
-## Caverns, Ravines & Aquifers
+## Related pages
 
-* **Surface Cave Entrances**: Generator V12+ ensures dry, supported cave mouths on hillsides that lead smoothly into deep subterranean networks.
-* **Regional Aquifers**: Caverns evaluate local water tables. While most caverns remain open and dry, lower regions form subterranean lakes or bubbling **Lava Reservoirs** (below Y=-32).
+[Structures](Structures) · [Ancient Chambers](Ancient-Chambers) · [Block Reference](Block-Reference) · [Tools and Equipment](Tools-and-Equipment)
 
-## Related Pages
+## Sources
 
-- [World Generation](World-Generation)
-- [Ancient Chambers](Ancient-Chambers)
-- [Mining & Tools](Tools-and-Equipment)
-
-← [Structures](Structures) • [Wiki Home](Home) • [Ancient Chambers](Ancient-Chambers) →
-
-
-
-## Sources and scope
-
-[README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.
+[src/TerrainDensity.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/TerrainDensity.cpp) · [src/WorldDensity.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/WorldDensity.cpp) · [src/WorldDiversity.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/WorldDiversity.cpp) · [src/UndergroundStructures.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/UndergroundStructures.cpp)

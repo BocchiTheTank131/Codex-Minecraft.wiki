@@ -12,7 +12,7 @@ Voxel Frontier's terrain is synthesized through a multi-octave procedural noise 
 
 ## World Height & Vertical Dimensions
 
-The world vertical coordinate span encompasses **384 blocks**, configured as follows:
+For Generators **V11–V24**, the world spans **384 blocks**, from Y=-64 through Y=319 inclusive. Historical V1–V10 worlds use Y=0 through Y=255. V15–V24 cap natural terrain/decoration at Y=256; this is distinct from the build ceiling:
 
 ```text
        Y = 319 ── Maximum Player Construction Ceiling
@@ -43,7 +43,7 @@ The world vertical coordinate span encompasses **384 blocks**, configured as fol
 The procedural engine derives each column and voxel through layered mathematical stages:
 1. **Continentalness**: Macro-scale noise determining broad continental landmasses, shelf shorelines, and connected ocean basins.
 2. **Erosion**: Governs regional terrain roughness and relief, differentiating flat plains from jagged mountainous ridges.
-3. **Peaks & Ridges**: Modulates mountain crests and valley floors, creating natural alpine passes without floating islands.
+3. **Peaks & Ridges**: Modulates mountain crests and valley floors, shaping ridges, valleys and passes. The exact pipeline depends on the saved generator version.
 4. **3D Density Carving**: Samples 3D noise lattices to carve overhangs, cliff roofs, hollow bluffs, and connected cave passages.
 5. **Aquifers**: Evaluates subterranean water tables. Caves below the aquifer level fill with water or deep lava, while upper caverns remain dry.
 6. **Biome Synthesis**: Evaluates normalized temperature, humidity, and elevation cooling to place surface materials and flora.
@@ -56,10 +56,6 @@ The procedural engine derives each column and voxel through layered mathematical
 
 ← [Troubleshooting](Troubleshooting) • [Wiki Home](Home) • [Generator Versions](Generator-Versions) →
 
-
-
 ## Sources and scope
 
 [src/Biome.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Biome.cpp) · [src/WorldGeography.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/WorldGeography.cpp) · [include/GeneratorVersion.h](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/include/GeneratorVersion.h).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

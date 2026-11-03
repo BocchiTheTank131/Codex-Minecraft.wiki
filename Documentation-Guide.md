@@ -26,3 +26,7 @@ Benchmarks need hardware, settings, seed, scene, warmup, workload and frame-time
 ## Sources
 
 [docs/ENGINE_OPTIMIZATION_VALIDATION_v2.18.1.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/docs/ENGINE_OPTIMIZATION_VALIDATION_v2.18.1.md)
+
+## Latest local candidate scope
+
+The November 3 audit also inspected the uncommitted pig/cow model and movement follow-up. Candidate-only headers/reports are local evidence, not available at the pinned release source commit. Public links must not pretend those files are already in that revision.

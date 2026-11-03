@@ -53,10 +53,6 @@ Discovered in subterranean vaults, ancient ruins, or crafted via expensive late-
 
 ← [Ancient Chambers](Ancient-Chambers) • [Wiki Home](Home) • [Adventure Journal](Adventure-Journal) →
 
-
-
 ## Sources and scope
 
 [src/Adventure.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Adventure.cpp) · [src/GameAdventure.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/GameAdventure.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

@@ -6,7 +6,7 @@
 
 ```text
 Codex-Minecraft/
-├── assets/                     # Embedded 16x16 sprite atlases, audio bank, manifests
+├── assets/                     # Runtime art, atlases and preview manifests
 ├── include/                    # Public C++ header declarations
 │   ├── Adventure.h             # Relic chambers, puzzles, adventure journal
 │   ├── Automation.h            # Digital logic, wires, repeaters, pistons, hoppers
@@ -29,11 +29,11 @@ Codex-Minecraft/
 │   ├── main.cpp                # Program entry point and runtime flags
 │   ├── Game.cpp                # Core application loop, frame timing, state machine
 │   ├── World.cpp               # Terrain generation algorithms (V1-V24)
-│   ├── Renderer.cpp            # Chunk mesh generation and draw dispatch
+│   ├── Renderer.cpp            # Shaders, resource management and draw dispatch
 │   └── ...                     # Subsystem implementations
 ├── tests/                      # Automated stability, regression, and benchmark suites
 │   ├── fixtures/               # Frozen historical generator hash tables
-│   └── stability/              # Catch2-style native C++ regression tests
+│   └── stability/              # Native production-object-linked regression drivers
 ├── tools/                      # Offline asset generators and audit scripts
 ├── CMakeLists.txt              # Primary CMake build script
 ├── package_release.ps1         # Automated release packaging pipeline
@@ -48,10 +48,6 @@ Codex-Minecraft/
 
 ← [Performance and Optimization](Performance-and-Optimization) • [Wiki Home](Home) • [Contributing Guidelines](Contributing) →
 
-
-
 ## Sources and scope
 
 [README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

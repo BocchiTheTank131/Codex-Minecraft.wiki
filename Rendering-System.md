@@ -2,7 +2,6 @@
 
 OpenGL 3.3 rendering with packed terrain vertices, mesh reuse and baked voxel lighting.
 
-
 ## Vertex format
 
 The GPU terrain vertex is 28 bytes, enforced by a static assertion:
@@ -28,14 +27,10 @@ AO is geometry-aware voxel corner shading baked by CPU mesh workers, **not SSAO*
 
 OpenGL upload, draw and cleanup calls stay on the graphics thread. Workers produce CPU geometry from immutable snapshots. Recycled buffers, deferred retirement and bounded queues reduce churn; individual driver calls can still exceed soft budgets. No universal polygon-reduction or FPS percentage is claimed.
 
-
 ## Related pages
 
 [Chunk Streaming](Chunk-Streaming) · [Performance and Optimization](Performance-and-Optimization) · [Engine Architecture](Engine-Architecture)
 
-
 ## Sources and scope
 
 [include/TerrainVertex.h](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/include/TerrainVertex.h) · [src/Renderer.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Renderer.cpp) · [src/WorldStreaming.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/WorldStreaming.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

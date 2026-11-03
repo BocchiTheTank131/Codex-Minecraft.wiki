@@ -1,59 +1,36 @@
-# Engine Architecture
+# Engine architecture
 
-> Main loop, 120 Hz simulation clock, threading model, and subsystems.
+Game owns the window, input routing, player, world and coordinated subsystem updates. Production declarations are in `include/`; the CMake executable target determines which implementation files are active.
 
-## Application Lifecycle & Main Loop
+## Main thread and workers
 
-Voxel Frontier's execution lifecycle is coordinated by `Game.cpp`:
-
-```text
-┌─────────────────────────────────────────────────────────────────┐
-│                     MAIN THREAD (Render Loop)                   │
-│                                                                 │
-│  [1. Input Polling] ──► GLFW events, keyboard, mouse deltas     │
-│  [2. Sim Clock]     ──► Fixed 120 Hz physics & player update    │
-│  [3. Logic Engine]  ──► 10 Hz automation tick & village routines│
-│  [4. Buffer Upload] ──► Frame-budgeted OpenGL VBO/EBO uploads   │
-│  [5. Draw Dispatch] ──► Frustum culling, terrain passes, UI     │
-│  [6. Commit Check]  ──► Background save snapshot coordination   │
-└───────────────┬─────────────────────────────────┬───────────────┘
-                │ Dispatches Generation Requests  │
-                ▼                                 ▼
-┌───────────────────────────────┐ ┌───────────────────────────────┐
-│    GENERATION WORKER POOL     │ │     MESHING WORKER POOL       │
-│  • Multi-noise evaluation     │ │  • Greedy quad merging        │
-│  • 3D density cavern carving  │ │  • Baked voxel AO computation │
-│  • Structure plan templates   │ │  • 28-byte vertex formatting  │
-└───────────────────────────────┘ └───────────────────────────────┘
+```mermaid
+flowchart TD
+    Input[GLFW input and UI] --> Game[Main thread Game]
+    Game --> Sim[Player and loaded world simulation]
+    Game --> Gen[Generation worker queue]
+    Gen --> Integrate[Main thread integration]
+    Integrate --> Mesh[Immutable mesh snapshots and workers]
+    Mesh --> Upload[Graphics thread upload and rendering]
+    Game --> Snapshot[Coherent save snapshot]
+    Snapshot --> Save[Background encoding and checkpoint commit]
+    Save --> Status[Main thread save status]
 ```
 
-## Core Engine Subsystems
+Generation workers compute terrain data; mesh workers consume immutable block/light halos. Live-world mutation, integration, OpenGL uploads and rendering remain coordinated on the main/graphics thread. Audio playback is handled through miniaudio's engine, not a claim that the main thread performs all mixing.
 
-### 1. Simulation Clock (`SimulationClock.h`)
-* Physics, player velocity, swept collision detection, and water buoyancy simulate at a **fixed 120 Hz step (8.33 ms)**.
-* Frame interpolation ensures perfectly smooth camera motion across high-refresh displays.
+## Simulation and overload
 
-### 2. Digital Logic & Automation Engine (`Automation.cpp`)
-* Simulates redstone power circuits, logic gates, repeaters, hoppers, and pistons at a deterministic **10 Hz tick rate**.
+SimulationClock advances in 1/120-second steps with at most 32 steps per rendered frame. It retains up to two seconds of debt; sustained overload beyond that explicitly drops excess. This limits runaway catch-up but is not a guarantee of perfect smoothness or unlimited real-time simulation fidelity. Automation uses 0.1-second ticks; other systems have their own bounded update cadences.
 
-### 3. Decoupled Threading Architecture
-* **Main Thread**: Owns the OpenGL context, windowing, UI, player simulation, and sound mixer.
-* **Generation Workers**: Multi-threaded pool generating chunk block data independently.
-* **Meshing Workers**: Multi-threaded pool building vertex buffers for ready chunks.
-* **OpenGL Upload Budget**: Main thread caps buffer uploads per frame using a soft millisecond budget to eliminate frame stutter during high-speed travel.
+Player motion resolves collision against actual block geometry. Spectator has a separate noclip branch. Streaming, gameplay and save state cross stages through explicit ownership and revision checks; a worker does not call OpenGL or encode mutable world pointers.
 
-## Related Pages
+See [Save System](Save-System) for the journal, manifest and per-file replacement transaction. It does not atomically rename an entire world directory. Settings and profiling options alter work budgets, not the stored generator identity.
 
-- [Rendering System](Rendering-System)
-- [Chunk Streaming](Chunk-Streaming)
-- [Save System](Save-System)
+## Related pages
 
-← [Building from Source](Building-from-Source) • [Wiki Home](Home) • [Rendering System](Rendering-System) →
+[Developer Guide](Developer-Guide) · [Chunk Streaming](Chunk-Streaming) · [Save System](Save-System) · [Rendering System](Rendering-System)
 
+## Sources
 
-
-## Sources and scope
-
-[README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.
+[src/Game.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Game.cpp) · [include/SimulationClock.h](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/include/SimulationClock.h) · [src/WorldStreaming.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/WorldStreaming.cpp) · [src/SaveSnapshot.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/SaveSnapshot.cpp) · [src/SaveFile.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/SaveFile.cpp)

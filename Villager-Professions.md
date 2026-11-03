@@ -15,7 +15,7 @@ Every villager in a settlement belongs to one of four persistent professions:
 
 ## Visual Presentation: Released vs. Candidate
 
-* **Released v2.20.0 Baseline**: Villagers utilize standard upright entity presentation and clothing textures.
+* **Released v2.20.0 Baseline**: Villagers use the older shared cuboid presentation. Profession accessories and the dedicated upright model below belong to the candidate, not the released model.
 * **Development Candidate v2.20.1 (Village Polish)**:
   * Features dedicated 3D upright villager models with custom profession clothing:
     * **Farmer**: Woven straw hat.
@@ -32,10 +32,6 @@ Every villager in a settlement belongs to one of four persistent professions:
 
 ← [Villages](Villages) • [Wiki Home](Home) • [Trading](Trading) →
 
-
-
 ## Sources and scope
 
 [src/Villages.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Villages.cpp) · [src/VillageBehavior.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/VillageBehavior.cpp) · [src/GameVillages.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/GameVillages.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

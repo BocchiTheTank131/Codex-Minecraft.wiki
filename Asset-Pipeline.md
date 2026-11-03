@@ -4,14 +4,14 @@
 
 ## Asset Pipeline Overview
 
-Voxel Frontier avoids runtime asset loading overhead by compiling and embedding art assets directly into release executables.
+Windows standalone releases embed art/audio resources; development builds use configured filesystem assets. Embedded resources still need decoding/upload and runtime rendering.
 
 ## 365 Offline-Rendered 64×64 Item Previews
 
-Every registered inventory item features a cached 64×64 pixel preview packed into an embedded texture atlas (`assets/inventory_previews.json`):
+Every registered inventory item features a cached 64×64 pixel preview packed into a runtime atlas; `assets/inventory_previews.json` records mapping and input/output fingerprints:
 * **Blocks**: Rendered in an orthographic isometric projection sampling true voxel materials, textures, and lighting.
 * **Tools & Items**: Rendered with shaded pixel silhouettes and depth extrusion.
-* **Zero Runtime Overhead**: Previews are generated offline using `tools/generate_item_thumbnails.py`, eliminating per-frame UI thumbnail rendering costs.
+* **Offline generation**: `tools/generate_item_thumbnails.py` prepares images before packaging. Runtime UI still builds/draws textured geometry; it does not re-render each block model to generate every icon each frame. Packaging rejects missing/stale preview fingerprints.
 
 ## World & Sprite Atlases
 
@@ -32,10 +32,6 @@ Every registered inventory item features a cached 64×64 pixel preview packed in
 
 ← [Save System](Save-System) • [Wiki Home](Home) • [Testing and Validation](Testing-and-Validation) →
 
-
-
 ## Sources and scope
 
 [README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

@@ -14,12 +14,12 @@ Voxel Frontier is distributed in two official Windows configurations:
 * **Recommended for normal gameplay.**
 * Installs to `%LOCALAPPDATA%\Programs\Voxel Frontier\`.
 * Stores persistent world saves, configuration, waypoints, and screenshots in `%LOCALAPPDATA%\VoxelFrontier\`.
-* Features multi-world management, autosaving every 12 seconds, and full in-game console command support (when Cheats are enabled).
+* Features multi-world management, attempting autosave after the eligible 12-second interval, and full in-game console command support (when Cheats are enabled).
 * Survives application upgrades and uninstall without deleting your worlds.
 
 ### 2. Stateless Standalone Demo (`Windows-Standalone.exe`)
 * **Single-file temporary gameplay demo.**
-* Operates strictly in memory; does not read from or write to disk saves.
+* Does not load or persist gameplay saves; diagnostic logs or explicit screenshots can still write files.
 * Every launch starts a temporary world; pressing "Return to Menu" discards the session.
 * Privileged cheat commands are disabled.
 * Ideal for quick testing, hardware evaluation, or demonstration without modifying local player profiles.
@@ -29,7 +29,7 @@ Voxel Frontier is distributed in two official Windows configurations:
 1. Launch **VoxelFrontier.exe**. You will arrive at the main menu featuring a real-time panorama.
 2. Select **PLAY** to open the **Select World** interface.
 3. Choose **CREATE NEW WORLD**:
-   * **World Name**: Give your world a descriptive name (duplicate names are safely handled via generated GUIDs).
+   * **World Name**: Give your world a descriptive name (display names are separate from generated world folder IDs).
    * **Game Mode**: Choose between **Survival** (resource gathering, health, hunger) or **Creative** (flight, unlimited resources).
    * **World Seed**: Enter an optional numeric seed, or leave blank to generate a pseudo-random seed.
    * **Cheats**: Toggle between **Off** (default) or **On** (enables `/gamemode`, `/give`, `/tp`, etc.).
@@ -40,7 +40,7 @@ Voxel Frontier is distributed in two official Windows configurations:
 * **HUD (Heads-Up Display)**: Displays health hearts (20 HP), hunger drumsticks (20 points), armor rating, hotbar (9 slots), and offhand indicator.
 * **Player Inventory (`E`)**: Contains 36 storage slots, 4 armor slots, 1 offhand slot, a 2x2 crafting grid, and the integrated Recipe Book.
 * **Debug Screen (`F3`)**: Displays real-time coordinates (X, Y, Z), chunk coordinates, active biome, facing direction, FPS, draw calls, terrain memory residency, and worker queue activity.
-* **Adventure Journal (`J`)**: Tracks discovered biomes, relic chambers, completed village tasks, and achievements.
+* **Adventure Journal (`J`)**: Tracks discovered biomes/sites, relics, chamber progress and achievements. Village tasks are in the village dialog.
 * **Pause Menu (`Esc`)**: Access Settings, Reset World, or Save & Return to Menu.
 
 ## Related Pages
@@ -52,10 +52,6 @@ Voxel Frontier is distributed in two official Windows configurations:
 
 ← [Home](Home) • [Wiki Home](Home) • [Installation](Installation) →
 
-
-
 ## Sources and scope
 
 [README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

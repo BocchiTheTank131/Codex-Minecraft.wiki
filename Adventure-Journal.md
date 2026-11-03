@@ -1,61 +1,28 @@
-# Adventure Journal
+# Adventure journal
 
-> Per-world discovery log, milestone experience, and challenge tracking.
+Press **J** (the configurable Journal action) to open or close the journal. Left/Right or Tab changes category; Up/Down changes page; Escape closes it. **Simulation continues while the journal is open**: find shelter before reading.
 
-## The Adventure Journal (`J`)
+## Categories in display order
 
-Press **`J`** (configurable in Controls) to open your personal, per-world Adventure Journal. The journal tracks your progress across four distinct categories.
+| Category | What it records |
+|---|---|
+| Biomes and sites | Visited biome names and discovered villages, outposts, pyramids, landmarks, underground sites and cave passages |
+| Chambers | Discovered/solved puzzles, trial wins and opened vaults; includes mechanism hints |
+| Relics | Three collectible relics, crafted tools and crafted relics |
+| Achievements | Awarded biome exploration thresholds and Relic Collector |
 
-## Journal Categories
+Village requests, supply, reputation and projects are shown in the **village dialog**, not a journal category. Their persistent state belongs to VLG1; journal progress uses ERL1 in the coordinated world checkpoint.
 
-```text
-┌────────────────────────────────────────────────────────┐
-│  ADVENTURE JOURNAL                               [J]   │
-├──────────────┬──────────────┬──────────────┬───────────┤
-│ [1] BIOMES   │ [2] RELICS   │ [3] CHAMBERS │ [4] MILES │
-├──────────────┴──────────────┴──────────────┴───────────┤
-│  DISCOVERED BIOMES: 14 / 35                            │
-│  • Plains           [✓]      • Dark Forest       [✓]   │
-│  • Forest           [✓]      • Badlands          [ ]   │
-│  • Desert           [✓]      • Mushroom Fields   [ ]   │
-│  • Mountains        [✓]      • Ice Spikes        [ ]   │
-│                                                        │
-│  NEXT MILESTONE: 15 Biomes Discovered (+6 XP)          │
-└────────────────────────────────────────────────────────┘
-```
+## One-time progression
 
-### 1. Biomes Category
-* Records every visited biome out of the 35 available.
-* Grants one-time milestone experience awards:
-  * **1 Biome**: +2 XP
-  * **5 Biomes**: +4 XP
-  * **15 Biomes**: +6 XP
-  * **35 Biomes (Complete World Survey)**: +8 XP
+Biome thresholds 1/5/15/35 grant 2/4/6/8 XP when eligible; collecting all three relics grants six XP. Creative may record progress without receiving Survival rewards. A successful Survival vault opening has a separate eight-XP reward. Threshold flags prevent repeated awards from reopening the journal or revisiting the same biome.
 
-### 2. Relics Category
-* Tracks discovered Surveyor Tokens, Cavern Shards, and Ancient Seals.
-* Records crafting of the Surveyor Compass, Echo Lantern, and Ancient Explorer Tool.
+The implementation caps site discoveries at 4,096 and puzzle records at 2,048. A record limit can prevent admitting another discovery; it does not create an endless reward loop. Chamber trials may require the surrounding loaded area, and reading the journal does not generate distant terrain.
 
-### 3. Chambers Category
-* Records solved puzzle chambers: Three Bells, Divided Current, and Pulse Hall.
-* Tracks unlocked Ancient Vaults and defeated Pillager ambushes.
+## Related pages
 
-### 4. Milestones & Challenges
-* Records completed village assistance requests and funded public works projects.
-* All journal progress is saved directly into the atomic checkpoint (`ERL1` record).
+[Ancient Chambers](Ancient-Chambers) · [Exploration and Relics](Exploration-and-Relics) · [Villages](Villages) · [Biomes](Biomes)
 
-## Related Pages
+## Sources
 
-- [Exploration & Relics](Exploration-and-Relics)
-- [Ancient Chambers](Ancient-Chambers)
-- [Biomes Directory](Biomes)
-
-← [Exploration and Relics](Exploration-and-Relics) • [Wiki Home](Home) • [Survival Mechanics](Survival-Mechanics) →
-
-
-
-## Sources and scope
-
-[src/Adventure.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Adventure.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.
+[src/Adventure.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Adventure.cpp) · [src/GameAdventure.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/GameAdventure.cpp)

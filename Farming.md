@@ -9,9 +9,9 @@ Farming provides a renewable supply of food, seeds, and crafting materials. Voxe
 ## Tilling, Hydration & Growth Rules
 
 ### 1. Farmland Tilling
-* Right-click Dirt or Grass with any Hoe to convert it to **Farmland**.
-* Farmland remains dry unless hydrated by adjacent water.
-* Farmland trampled by falling entities reverts to Dirt, uprooting any planted crop.
+* Right-click the top face of Dirt, Grass or Coarse Dirt with a Hoe **or Shovel**, with clear space above, to till it. Survival use wears the tool.
+* Plant from above using the appropriate seed or vegetable; berries also accept suitable natural ground. Farmland can hydrate from nearby water or qualifying rain.
+* If a plant loses its required support, cleanup retains its harvest resources before removal. No falling-entity trampling mechanic was found in the inspected player/farming paths.
 
 ### 2. Hydration Mechanics
 * Farmland is hydrated if water (source or flowing) exists within **4 blocks horizontally** on the same Y level or 1 block above.
@@ -19,7 +19,7 @@ Farming provides a renewable supply of food, seeds, and crafting materials. Voxe
 * **Growth Speed Multiplier**: Wet hydrated farmland grants a **1.4× growth speed boost** (40% faster development compared to dry soil).
 
 ### 3. Light & Simulation Requirements
-* Crops require a minimum block light or sky light level of **9 or higher** to grow.
+* Natural growth accumulation requires effective daylight-adjusted sky light or block light of **9 or higher**. Individual growth operations also validate support, light and space.
 * Crops grow through **4 stages (0, 1, 2, and 3)**. Stage 3 represents full maturity.
 * Standard crop stage target time is **28 to 40 seconds** under active simulation.
 * **Loaded Terrain Only**: Crops simulate only within active simulation distance. Unloaded chunks experience zero offline growth.
@@ -39,8 +39,10 @@ Farming provides a renewable supply of food, seeds, and crafting materials. Voxe
 ## Composting & Bone Meal
 
 * **Crafting Composter**: 7 Planks in a U-shape in the Crafting Table.
-* **Composting Produce**: Right-click the composter with excess seeds, leaves, flowers, or crops to raise its internal compost level (5 visual stages).
-* **Bone Meal**: Reaching the final stage produces **Bone Meal**. Right-clicking crops with Bone Meal instantly advances them by 1–2 growth stages.
+* **Composting Produce**: Right-click the composter with accepted seeds, leaves, produce or mushrooms to raise its internal compost level (5 visual stages).
+* **Bone Meal**: After four accepted compost inputs, right-click the full composter to collect one Bone Meal as a world drop. Output admission must succeed before compost is reset. Fertilizer advances eligible crops/bushes by one or sometimes two stages, bypassing the normal light check. It matures stems but does **not** immediately produce their fruit; mature crops reject further fertilizer.
+* Right-click a stage-2/3 berry bush without Bone Meal to collect **2/3 berries**, leaving stage 1. The table above describes **breaking** the bush instead.
+* Sugar cane grows up to three blocks high with a 70-second target; mushrooms have a 180-second spread target and low-light/density checks. All timers remain subject to loaded simulation and bounded scheduling.
 
 ## Related Pages
 
@@ -50,10 +52,6 @@ Farming provides a renewable supply of food, seeds, and crafting materials. Voxe
 
 ← [Survival Mechanics](Survival-Mechanics) • [Wiki Home](Home) • [Animal Husbandry](Animal-Husbandry) →
 
-
-
 ## Sources and scope
 
 [src/Definitions.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Definitions.cpp) · [src/Survival.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Survival.cpp) · [src/Farming.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Farming.cpp) · [src/Equipment.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Equipment.cpp) · [src/Player.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Player.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

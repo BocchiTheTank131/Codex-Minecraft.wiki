@@ -7,7 +7,7 @@
 To maintain software integrity and avoid fabricated claims, the following verified limitations are documented:
 
 ### 1. Large-Coordinate Floating Point Precision
-* **Behavior**: At extreme distances near **±8,388,608 blocks** and beyond from the world origin, single-precision 32-bit floating point calculations lose sub-voxel precision. This manifests as jittery camera translation, jerky entity walking, and imprecise raycast targeting.
+* **Behavior**: Single-precision world-space calculations progressively lose fractional precision with distance; at **±8,388,608 blocks**, float spacing reaches one block. This manifests as jittery camera translation, jerky entity walking, and imprecise raycast targeting.
 * **Status**: There is no guaranteed precision-safe boundary at ±100,000 blocks; precision degrades with distance. A coordinated migration to camera-relative double-precision coordinates remains deferred to avoid breaking existing chunk vertex formats.
 
 ### 2. Standalone Demo Statelessness
@@ -33,10 +33,6 @@ To maintain software integrity and avoid fabricated claims, the following verifi
 
 ← [Version History](Version-History) • [Wiki Home](Home) • [Credits](Credits) →
 
-
-
 ## Sources and scope
 
 [README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

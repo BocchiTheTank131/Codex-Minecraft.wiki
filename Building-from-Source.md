@@ -11,7 +11,7 @@
 
 ## Windows Build (Visual Studio / MSVC)
 
-Open PowerShell in the repository root:
+Check `cmake --version` and `cmake --help` first; choose an installed supported generator. The examples use Visual Studio 18 2026 x64, the current packaging default. Open PowerShell in the repository root:
 
 ```powershell
 # 1. Configure CMake build directory
@@ -20,9 +20,11 @@ cmake -S . -B build -G "Visual Studio 18 2026" -A x64
 # 2. Build Release executable (multi-threaded)
 cmake --build build --config Release --parallel 4
 
-# 3. Launch compiled executable
+# Launch from the repository root so development assets resolve
 .\build\Release\VoxelFrontier.exe
 ```
+
+For regression gameplay, use the isolated profile and marker procedure in [Testing and Validation](Testing-and-Validation). The ordinary launch above uses your normal development profile.
 
 ### Standalone Release Configurations
 To build the single-file executables with embedded assets and static MSVC runtime:
@@ -76,10 +78,6 @@ Compiled artifacts are output to `dist/`:
 
 ← [Developer Guide](Developer-Guide) • [Wiki Home](Home) • [Engine Architecture](Engine-Architecture) →
 
-
-
 ## Sources and scope
 
 [CMakeLists.txt](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/CMakeLists.txt) · [package_release.ps1](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/package_release.ps1).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

@@ -28,10 +28,6 @@ Crafted from 5 matching Planks in an open U-shape across the six wood varieties 
 
 ← [Logic and Automation](Logic-and-Automation) • [Wiki Home](Home) • [Maps and Waypoints](Maps-and-Waypoints) →
 
-
-
 ## Sources and scope
 
 [src/Transportation.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Transportation.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

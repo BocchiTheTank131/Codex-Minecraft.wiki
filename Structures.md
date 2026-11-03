@@ -15,10 +15,10 @@
 
 ### 2. Pillager Outposts
 * Tall wooden and cobblestone watchtowers surrounded by tent encampments and target dummies.
-* Spawn hostile Pillagers armed with ranged crossbows.
+* Can place hostile Pillager encounters. Do not assume the Nijika arrow behavior or a craftable crossbow applies to Pillagers.
 
 ### 3. Desert Pyramids & Desert Wells
-* Pyramids feature sandstone architecture with a subterranean hidden chamber beneath blue terracotta flooring.
+* Pyramids use sandstone templates and versioned underground treasure placement. Look for the actual generated openings rather than assuming a Minecraft-style trap layout.
 * Wells provide rare water sources across arid desert dunes.
 
 ### 4. Wilderness Landmarks (Generator V23)
@@ -32,7 +32,7 @@
 
 ### 1. Abandoned Mineshafts (Generator V19+)
 * Extensive branching 3x3 tunnel corridors supported by wooden arch beams and fence posts.
-* Contain storage minecart chests, cobwebs, and iron ore veins.
+* Include supported corridors, cobwebs and ordinary treasure chests. Minecart entities and rail transport are not implemented.
 
 ### 2. Monster Dungeons
 * Subterranean cobblestone and mossy stone rooms containing loot chests and guarded by finite Pillager squads.
@@ -48,10 +48,6 @@
 
 ← [Terrain and Geography](Terrain-and-Geography) • [Wiki Home](Home) • [Caves and Underground](Caves-and-Underground) →
 
-
-
 ## Sources and scope
 
 [README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

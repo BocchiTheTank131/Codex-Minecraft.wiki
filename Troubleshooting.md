@@ -1,57 +1,38 @@
-# Troubleshooting & Diagnostics
+# Troubleshooting
 
-> Solutions for graphics, performance, crash, and save issues.
+## Before changing anything
 
-## Crash on Startup
+Record the exact release, full/demo build, seed, saved generator, settings and steps to reproduce. Keep the diagnostic log and back up the complete world with matching manifest/components. Do not delete a checkpoint or mix files from different generations to try to make it load.
 
-### 1. "OpenGL 3.3 Core Profile Failed to Initialize"
-* **Cause**: Your graphics card or installed display driver does not support OpenGL 3.3 Core Profile.
-* **Resolution**:
-  * Update your GPU drivers directly from NVIDIA, AMD, or Intel.
-  * On laptops with dual GPUs (Intel + NVIDIA/AMD), ensure Voxel Frontier is configured in Windows Graphics Settings to use the "High Performance" dedicated GPU.
+## Startup or graphics failure
 
-### 2. Missing MSVC Runtime Errors
-* **Cause**: Running unbundled development builds without MSVC redistributables.
-* **Resolution**: Official release packages (`Windows-Setup.exe` and `Windows-Standalone.exe`) statically link the MSVC runtime. If running a custom build from source, install the *Visual C++ 2015–2022 Redistributable (x64)*.
+An OpenGL context/shader failure can involve driver support, the selected GPU or the launch environment. Use a driver supporting OpenGL 3.3 and inspect the actual log message. Development builds may also be missing configured assets or matching runtime libraries; official standalone packages embed assets/static runtime but still require a working OS/driver. A source-build configuration is not evidence of a tested Linux release.
 
-## Save Recovery & Data Integrity
+## Lost progress or failed saves
 
-### Recovering a Failed Checkpoint
-If a world crashes during saving or experiences sudden power loss:
-1. Launch Voxel Frontier and click **PLAY**.
-2. In the **Select World** list, highlight the damaged world.
-3. Press **`R` twice within 5 seconds**.
-4. If a valid verified checkpoint exists, the engine will create an isolated recovery world (`world-<id>-recovered`) and leave the original files untouched.
-5. Launch the recovered world to verify your progress.
+The standalone demo intentionally discards gameplay progress. In the full game, Saved means the coordinated commit completed. If saving is blocked, preserve the error/log; subsequent writes can be held back to protect recovery data. In Select World, R twice within five seconds attempts verified previous-checkpoint recovery into a separate world. Recovery can fail if no valid previous generation remains.
 
-## Performance & Stuttering
+## Frame time and memory
 
-| Symptom | Primary Cause | Recommended Fix |
-|---|---|---|
-| **Periodic frame hitching while moving** | Render distance too high for CPU meshing workers | Lower Render Distance to 8–12 chunks; set Chunk Streaming to *Balanced* or *High*. |
-| **Low average FPS in dense forests** | High foliage vertex counts and voxel AO sampling | Set Graphics Preset to *Low* (disables baked AO); set MSAA to *Off*. |
-| **High GPU VRAM usage** | Render distance set to 32 or 64 chunks | Extreme render distances require 4GB+ dedicated VRAM. Keep render distance at 12–16 chunks on modest hardware. |
+| Symptom | Useful first check |
+|---|---|
+| Hitches during travel | Compare stationary and moving scenes; inspect generation/mesh/upload queues and save activity |
+| Slow dense scenes | Reduce render distance, particles/effects or MSAA one at a time |
+| High RAM/VRAM | Distinguish process memory, used geometry and reserved GPU buffer capacity |
+| Slow simulation | Check active simulation range and loaded entities/machines |
 
-## Diagnostics & Engine Logs
+Streaming presets change scheduling; High is not automatically faster on every CPU. There is no certified fixed VRAM threshold per render distance. Reused allocations can keep memory resident after travel without proving a leak. See [Performance and Optimization](Performance-and-Optimization).
 
-When diagnosing engine issues, inspect the primary log file located at:
-```text
-%LOCALAPPDATA%\VoxelFrontier\logs\VoxelFrontier.log
-```
-The log records GPU vendor information, active OpenGL extensions, worker pool initialization, save checkpoint verification results, and any shader compilation errors.
+## Interaction problems
 
-## Related Pages
+Recheck configured action keys and contextual shortcuts. Locked hotbar slots are excluded from bulk transfers/trading, and a full destination can reject an action without consuming payment or rewards. Village time/stock advances only while its center is loaded and simulated. On steep terrain, local navigation can fail without teleporting the NPC.
 
-- [Settings](Settings)
-- [Performance & Optimization](Performance-and-Optimization)
-- [Save System](Save-System)
+The default installed-game log is under `%LOCALAPPDATA%\VoxelFrontier\logs`. An explicit test data-root override changes that location. Include only relevant logs and avoid exposing personal paths or unrelated data in public issues.
 
-← [FAQ](FAQ) • [Wiki Home](Home) • [World Generation](World-Generation) →
+## Related pages
 
+[Save System](Save-System) · [Settings](Settings) · [Known Limitations](Known-Limitations)
 
+## Sources
 
-## Sources and scope
-
-[README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.
+[src/UserData.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/UserData.cpp) · [src/SaveFile.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/SaveFile.cpp) · [src/WorldStreaming.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/WorldStreaming.cpp) · [src/QualityOfLife.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/QualityOfLife.cpp)

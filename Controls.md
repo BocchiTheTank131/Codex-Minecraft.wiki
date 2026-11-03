@@ -33,12 +33,12 @@ Listed action bindings can be customized by opening **Pause Menu (`Esc`) → Set
 |---|---|---|
 | `E` | Inventory | Toggles the 36-slot player inventory and Recipe Book. |
 | `U` | Recipes Using Item | Hover any inventory item and press `U` to open the Recipe Book filtered to recipes that consume it. |
-| `J` | Adventure Journal | Opens the per-world Adventure Journal tracking biomes, relics, and milestones. |
+| `J` | Adventure Journal | Opens the per-world journal; simulation continues while it is open. |
 | `M` | Cartography Map | Toggles full-screen survey map viewer when holding a filled map. |
 | `N` | Waypoint Manager | Opens the 64-slot custom waypoint and beacon navigation interface. |
 | `F6` | Refresh Map | Refreshes map pixels from loaded terrain columns while map is open. |
 | `/` | Console Command | Opens the chat and command console with `/` pre-populated. |
-| `Esc` | Pause / Close UI | Pauses gameplay and opens menu; closes any active UI window. |
+| `Esc` | Pause / Close UI | Closes the active contextual panel, or opens the pause menu. Journal/village panels do not themselves pause simulation. |
 | `G` | Toggle Fullbright | Toggles full ambient light override (independent of brightness setting). |
 | Hold `C` + `Scroll` | Cinematic Zoom | Smooth FOV zoom lens (adjust magnification with mouse scroll wheel). |
 | `F2` | Screenshot | Captures an uncompressed BMP screenshot to `%LOCALAPPDATA%\VoxelFrontier\screenshots\`. |
@@ -61,10 +61,6 @@ Listed action bindings can be customized by opening **Pause Menu (`Esc`) → Set
 
 ← [Your First Day](Your-First-Day) • [Wiki Home](Home) • [Settings](Settings) →
 
-
-
 ## Sources and scope
 
 [src/InputManager.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/InputManager.cpp) · [src/Game.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/Game.cpp) · [src/GameNavigation.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/GameNavigation.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

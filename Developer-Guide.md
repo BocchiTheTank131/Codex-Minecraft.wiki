@@ -6,9 +6,9 @@
 
 Voxel Frontier is engineered from scratch in modern **C++17** and **OpenGL 3.3 Core Profile**. It is designed around four technical tenets:
 
-1. **Zero External Runtime Dependencies**: Standalone executables embed all runtime art, shaders, 64px item previews, and audio tracks directly into the binary.
-2. **Byte-for-Byte Backward Compatibility**: The engine preserves **Generators V1 through V24 byte-for-byte**. World versions are strictly isolated.
-3. **Transactional Immutable Persistence**: Saves are encoded from immutable background snapshots and committed atomically using staged directory renames.
+1. **Embedded release assets**: Windows standalone builds embed runtime art and audio and statically link the MSVC runtime. A compatible OS and OpenGL driver are still required; source-development builds use their configured asset paths.
+2. **Versioned generation compatibility**: The engine preserves **Generators V1 through V24 byte-for-byte**. World versions are strictly isolated.
+3. **Transactional Immutable Persistence**: Saves encode coherent immutable snapshots and commit staged component files through a journaled transaction with per-file atomic replacement and a manifest.
 4. **Thread-Safe Decoupling**: Heavy procedural generation and chunk meshing execute on background worker pools; the main thread remains responsive for input, physics, and frame-budgeted OpenGL uploads.
 
 ## Technical Stack & Dependencies
@@ -26,7 +26,7 @@ All dependencies are pinned and automatically fetched via CMake's `FetchContent`
 
 * `include/`: Public C++ header files and interfaces.
 * `src/`: C++ implementation translation units.
-* `assets/`: Embedded 16×16 sprite atlases, thumbnail manifests, and OGG audio.
+* `assets/`: Runtime art, atlases and thumbnail manifests; OGG audio is under `sounds/`.
 * `docs/`: Historical validation reports, measured benchmarks, and audit documentation.
 * `tests/`: Automated regression harness and historical generator hash baselines.
 * `tools/`: Offline Python utilities for thumbnail generation and validation scripts.
@@ -39,10 +39,6 @@ All dependencies are pinned and automatically fetched via CMake's `FetchContent`
 
 ← [Console Commands](Console-Commands) • [Wiki Home](Home) • [Building from Source](Building-from-Source) →
 
-
-
 ## Sources and scope
 
 [README.md](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/README.md).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.

@@ -8,6 +8,7 @@ Press **`/`** during gameplay to open the command input terminal. Privileged com
 
 * **Autocomplete (`Tab`)**: Cycles through matching command suggestions and argument keywords.
 * **History (`Up` / `Down`)**: Recalls up to 100 recent session commands.
+* **Selectors**: `/give` and `/kill` accept `@s` or `@p`; both refer to this single-player session.
 * **Relative Coordinates (`~`)**: Use `~` for current position (e.g. `~ ~5 ~` places 5 blocks above player).
 
 ## Complete Command Reference (12 Registered Commands)
@@ -16,7 +17,7 @@ Press **`/`** during gameplay to open the command input terminal. Privileged com
 |---|---|---|---|
 | `/help [command]` | No | Displays available commands or usage for a specific command. | `/help give` |
 | `/seed` | No | Outputs the numeric world generation seed. | `/seed` |
-| `/gamemode <survival\|creative\|spectator>` | **Yes** | Switches active player game mode (use the complete mode names). | `/gamemode creative` |
+| `/gamemode <survival\|creative\|spectator>` | **Yes** | Switches active player game mode (`s` and `c` are accepted aliases). | `/gamemode creative` |
 | `/time <set <day\|noon\|night\|midnight\|sec>\|add <sec>>` | **Yes** | Sets or advances the 1,200s day/night world clock. | `/time set noon` |
 | `/weather <clear\|rain\|thunder> [seconds]` | **Yes** | Changes weather pattern for up to 86,400 seconds. | `/weather thunder 300` |
 | `/weather query` | **Yes** | Displays active weather state and remaining duration. | `/weather query` |
@@ -37,10 +38,6 @@ Press **`/`** during gameplay to open the command input terminal. Privileged com
 
 ← [Inventory and QoL](Inventory-and-QoL) • [Wiki Home](Home) • [Developer Guide](Developer-Guide) →
 
-
-
 ## Sources and scope
 
 [src/CommandSystem.cpp](https://github.com/BocchiTheTank131/Codex-Minecraft/blob/48f751131a5a5d430fdbb4ce5b2dcba5a7aee6c1/src/CommandSystem.cpp).
-
-Reviewed November 3, 2026 against the local v2.20.1 candidate and published v2.20.0 baseline. Source links pin the published baseline; explicitly labeled candidate changes are not included in that commit.
